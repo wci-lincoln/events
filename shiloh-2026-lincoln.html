@@ -161,6 +161,22 @@ h1.eyebrow { margin: 6px 0 0; }
 .sched time { font-family: var(--font-cond); font-weight: 800; font-size: 16px; letter-spacing: .04em; font-variant-numeric: tabular-nums; color: var(--hl); }
 .sched .what b { display: block; font-weight: 600; }
 .sched .what span { font-size: 13px; color: var(--muted); }
+/* venue cards: Moorland reads crimson (ivory on the band), the other venue reads gold, everywhere on the page */
+.vcards { display: grid; gap: 8px; margin-top: 10px; }
+.vcard { display: grid; gap: 3px; justify-items: start; border: 1px solid var(--line); border-left: 5px solid var(--crimson); border-radius: 10px; background: var(--surface); padding: 10px 12px; }
+.vcard .vwhen { font-family: var(--font-cond); font-weight: 700; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; border-radius: 999px; padding: 3px 10px; margin-bottom: 3px; background: var(--crimson); color: var(--ivory); }
+.vcard b { font-weight: 700; font-size: 16px; line-height: 1.25; }
+.vcard .vaddr { font-size: 14px; line-height: 1.35; color: var(--muted); }
+.vcard .vlink { font-size: 14px; font-weight: 600; margin-top: 2px; }
+.vcard .actions { justify-self: stretch; margin-top: 8px; }
+.vcard .actions .btn { font-size: 13px; padding: 10px 6px; white-space: nowrap; }
+.vcard.alt { border-color: var(--gold); background: rgba(217, 166, 58, .18); }
+.vcard.alt .vwhen { background: var(--gold); color: var(--ink); }
+.band .vcard { border-left-color: var(--ivory); }
+.band .vcard .vwhen { background: var(--ivory); color: var(--crimson-deep); }
+.band .vcard.alt { border-color: var(--gold); background: rgba(217, 166, 58, .16); }
+.band .vcard.alt .vwhen { background: var(--gold); color: var(--ink); }
+#dayVenue { margin-top: 8px; }
 .note { font-size: 13px; color: var(--muted); border: 1px dashed var(--line); border-radius: 10px; padding: 8px 10px; margin-top: 10px; }
 
 /* forms */
@@ -197,15 +213,16 @@ label.f input::placeholder, label.f textarea::placeholder { color: var(--muted);
 
 .units { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .bn { font-style: normal; display: inline-grid; place-items: center; width: 18px; height: 18px; border-radius: 5px; background: var(--gold); color: var(--ink); font-family: var(--font-cond); font-weight: 800; font-size: 12px; margin-right: 6px; vertical-align: 1px; }
-.grid { display: grid; grid-template-columns: minmax(96px, 1.5fr) repeat(5, 1fr); gap: 4px; margin-top: 6px; }
+.grid { display: grid; grid-template-columns: minmax(76px, 1fr) repeat(5, minmax(0, 1fr)); gap: 4px; margin-top: 6px; }
 .grid .gh { font-family: var(--font-cond); font-weight: 700; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--hl); text-align: center; padding: 2px 0; line-height: 1.1; }
 .grid .gh small { display: block; font-weight: 600; opacity: .7; letter-spacing: .04em; }
 .grid .gl { font-family: var(--font-cond); font-weight: 700; font-size: 13px; line-height: 1.05; display: flex; align-items: center; gap: 6px; padding: 2px 2px; min-width: 0; }
 .grid .gl .bn { margin: 0; flex: none; }
 .grid .gl small { display: block; font-weight: 600; font-size: 11px; color: var(--muted); letter-spacing: .04em; margin-top: 2px; }
-.grid .gc { display: grid; place-items: center; min-height: 40px; border-radius: 8px; background: var(--surface); border: 1px solid var(--line); cursor: pointer; }
+.grid .gc { display: grid; place-items: center; align-content: center; gap: 3px; padding: 5px 0 4px; min-height: 48px; border-radius: 8px; background: var(--surface); border: 1px solid var(--line); cursor: pointer; }
 .grid .gc.none { background: transparent; border-style: dashed; opacity: .3; cursor: default; }
 .grid .gc input { accent-color: var(--gold); width: 18px; height: 18px; margin: 0; }
+.grid .gc small { font-family: var(--font-cond); font-weight: 700; font-size: 10px; line-height: 1; letter-spacing: 0; color: var(--muted); font-variant-numeric: tabular-nums; }
 .grid .gc:has(input:checked) { background: rgba(217,166,58,.35); border-color: var(--gold-deep); }
 .presets { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .presets .tag { font-size: 13px; padding: 5px 8px; }
@@ -269,8 +286,11 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
       <p class="scripture">Six days of the Word, prayer and prophetic encounters.</p>
       <div class="facts">
         <span class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Tue 8 – Sun 13 Dec 2026</span>
-        <span class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span id="factVenue">Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH</span></span>
         <span class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>Livestream from Canaanland, Ota</span>
+      </div>
+      <div class="vcards" id="heroVenues">
+        <div class="vcard"><span class="vwhen">Tue, Thu, Fri, Sat and Sun</span><b>Moorland Community Centre</b><span class="vaddr">Moorland Avenue, Lincoln LN6 7NH</span></div>
+        <div class="vcard alt"><span class="vwhen">Wed only</span><b>Bud Robinson Community Centre</b><span class="vaddr">Maple Street, Lincoln LN5 8QS</span></div>
       </div>
     </div>
   </section>
@@ -314,7 +334,7 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
       <div class="panel">
         <p>Shiloh is the annual prophetic gathering of Living Faith Church Worldwide (Winners’ Chapel), instituted in 1999 by God through His servant Bishop David Oyedepo. Every December the Winners family gathers at Canaanland, Ota, and in viewing centres across the nations, to hear the Word, pray, and receive what God has for the coming year.</p>
         <h4>Come for all of it</h4>
-        <p>The Word at Shiloh builds from the Prayer Hour through the Morning Session and the classes into the Encounter Night, so plan your week around all six days and come expecting.</p>
+        <p>The Word at Shiloh builds from the Morning Session through the classes into the Encounter Night, so plan your week around all six days and come expecting.</p>
         <div class="tags"><button class="tag" data-copy="#Shiloh2026">#Shiloh2026</button><button class="tag" data-copy="#FarAbove">#FarAbove</button><button class="tag" data-copy="#WCILincoln">#WCILincoln</button></div>
       </div>
     </details>
@@ -326,6 +346,7 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
       </summary>
       <div class="panel">
         <div class="days" id="days" role="tablist"></div>
+        <div id="dayVenue"></div>
         <ul class="sched" id="sched"></ul>
         <div class="actions"><a class="btn btn-ghost wide" id="calBtn" href="#" target="_blank" rel="noopener">Add Shiloh week to my calendar</a></div>
       </div>
@@ -333,14 +354,13 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
     <details class="tile" id="venue">
       <summary>
         <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
-        <span class="t"><b>Where is it?</b><span>Lincoln venue, parking, directions</span></span>
+        <span class="t"><b>Where is it?</b><span>Two Lincoln venues, parking, directions</span></span>
         <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
       </summary>
       <div class="panel">
-        <h4>Lincoln viewing centre</h4>
-        <div class="copybox"><code id="venueText">Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH</code><button class="btn btn-outline" data-copy-target="venueText">Copy</button></div>
-        <p>Every session is here, broadcast from Canaanland, with the whole church together in one room. Parking on site. Please leave the spaces nearest the entrance for the elderly.</p>
-        <div class="actions"><a class="btn btn-gold wide" id="dirBtn2" href="#" target="_blank" rel="noopener">Open in Maps</a></div>
+        <p>Shiloh in Lincoln meets at two venues this year. Wednesday 9 December is at Bud Robinson Community Centre. Every other day is at Moorland Community Centre.</p>
+        <div class="vcards" id="venueList"></div>
+        <p>Every session is broadcast from Canaanland, with the whole church together in one room. Moorland Community Centre has parking on site. Please leave the spaces nearest the entrance for the elderly.</p>
       </div>
     </details>
 
@@ -370,7 +390,7 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
       </summary>
       <div class="panel">
         <h4>Driving?</h4>
-        <p>If you have a car, come in it and fill the spare seats with someone on your way, especially for the 5:00am sessions.</p>
+        <p>If you have a car, come in it and fill the spare seats with someone on your way, especially for the 6:00am sessions.</p>
         <h4>Routes we already run</h4>
         <ul class="routes">
           <li><div><b>Lincoln</b><span>Meeting point sent on booking</span></div><em>Times sent on booking</em></li>
@@ -385,12 +405,12 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
             <label class="f">Phone<input id="busPhone" name="phone" type="tel" inputmode="tel" required pattern="\s*(\+44\s?7\d{3}|07\d{3})\s?\d{3}\s?\d{3}\s*" title="A UK mobile number, e.g. 07700 900123" placeholder="Mobile, e.g. 07700 900123"></label>
           </div>
           <div class="row2">
-            <label class="f">Pickup<select id="busRoute"><option>Lincoln</option><option>Newark</option><option>Gainsborough</option><option>Grimsby</option><option>Somewhere else (suggest below)</option></select></label>
-            <label class="f">Seats<select id="busSeats"><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></label>
+            <label class="f">Pickup<select id="busRoute" required><option value="" disabled selected>Choose</option><option>Lincoln</option><option>Newark</option><option>Gainsborough</option><option>Grimsby</option><option>Somewhere else (suggest below)</option></select></label>
+            <label class="f">Seats<select id="busSeats" required><option value="" disabled selected>Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></label>
           </div>
           <label class="f">Your seat, session by session</label>
           <div class="presets" data-grid="busGrid">
-            <button type="button" class="tag" data-preset="1234">Every session</button>
+            <button type="button" class="tag" data-preset="123">Every session</button>
             <button type="button" class="tag" data-preset="">Clear</button>
           </div>
           <div class="grid" id="busGrid" aria-label="Pick days and sessions"></div>
@@ -411,15 +431,15 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
         <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
       </summary>
       <div class="panel">
-        <p>Coming in from outside Lincoln, or want to be close for every 5:00am session? Tell us who is coming and for how long, and the hospitality team will come back to you with options.</p>
+        <p>Coming in from outside Lincoln, or want to be close for every 6:00am session? Tell us who is coming and for how long, and the hospitality team will come back to you with options.</p>
         <form class="form" id="campForm">
           <div class="row2">
             <label class="f">Name<input id="campName" required minlength="2" placeholder="Your full name"></label>
             <label class="f">Phone<input id="campPhone" type="tel" inputmode="tel" required pattern="\s*(\+44\s?7\d{3}|07\d{3})\s?\d{3}\s?\d{3}\s*" title="A UK mobile number, e.g. 07700 900123" placeholder="Mobile, e.g. 07700 900123"></label>
           </div>
           <div class="row2">
-            <label class="f">People<select id="campPeople"><option>1</option><option>2</option><option>3</option><option>4</option><option>Family (5+)</option></select></label>
-            <label class="f">Nights<select id="campNights"><option>Tue – Sat (4)</option><option>Tue – Sun (5)</option><option>Fri – Sun (2)</option><option>Other</option></select></label>
+            <label class="f">People<select id="campPeople" required><option value="" disabled selected>Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>Family (5+)</option></select></label>
+            <label class="f">Nights<select id="campNights" required><option value="" disabled selected>Choose</option><option>Tue – Sat (4)</option><option>Tue – Sun (5)</option><option>Fri – Sun (2)</option><option>Other</option></select></label>
           </div>
           <label class="f">Anything we should know?<textarea id="campNote" placeholder="Coming from…, dietary needs, mobility, children’s ages"></textarea></label>
           <div class="actions">
@@ -477,19 +497,19 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
             <label class="f">Phone<input id="shirtPhone" type="tel" inputmode="tel" required pattern="\s*(\+44\s?7\d{3}|07\d{3})\s?\d{3}\s?\d{3}\s*" title="A UK mobile number, e.g. 07700 900123" placeholder="Mobile, e.g. 07700 900123"></label>
           </div>
           <div class="row2">
-            <label class="f">Item<select id="shirtItem"><option>Polo shirt</option><option>Hoodie</option></select></label>
-            <label class="f">Fit<select id="shirtFit"><option>Men</option><option>Women</option><option>Kids</option></select></label>
+            <label class="f">Item<select id="shirtItem" required><option value="" disabled selected>Choose</option><option>Polo shirt</option><option>Hoodie</option></select></label>
+            <label class="f">Fit<select id="shirtFit" required><option value="" disabled selected>Choose</option><option>Men</option><option>Women</option><option>Kids</option></select></label>
           </div>
           <label class="f">Colour</label>
           <div class="swatches" id="colours">
-            <button type="button" class="swatch" aria-pressed="true" data-v="White"><i style="background:#FFFFFF"></i>White</button>
+            <button type="button" class="swatch" aria-pressed="false" data-v="White"><i style="background:#FFFFFF"></i>White</button>
             <button type="button" class="swatch" aria-pressed="false" data-v="Red"><i style="background:#D81F26"></i>Red</button>
             <button type="button" class="swatch" aria-pressed="false" data-v="Wine"><i style="background:#6E1423"></i>Wine</button>
           </div>
           <label class="f">Size</label>
           <div class="sizes" id="sizes">
             <button type="button" class="size" aria-pressed="false">S</button>
-            <button type="button" class="size" aria-pressed="true">M</button>
+            <button type="button" class="size" aria-pressed="false">M</button>
             <button type="button" class="size" aria-pressed="false">L</button>
             <button type="button" class="size" aria-pressed="false">XL</button>
             <button type="button" class="size" aria-pressed="false">2XL</button>
@@ -497,8 +517,8 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
             <button type="button" class="size" aria-pressed="false">4XL</button>
           </div>
           <div class="row2" id="sleeveRow">
-            <label class="f" id="sleeveField">Sleeve<select id="shirtSleeve"><option>Short</option><option>Long</option></select></label>
-            <label class="f">Quantity<select id="shirtQty"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+            <label class="f" id="sleeveField">Sleeve<select id="shirtSleeve" required><option value="" disabled selected>Choose</option><option>Short</option><option>Long</option></select></label>
+            <label class="f">Quantity<select id="shirtQty" required><option value="" disabled selected>Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
           </div>
           <div class="actions">
             <button class="btn btn-gold" type="submit">Send via WhatsApp</button>
@@ -540,14 +560,14 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
           </div>
           <label class="f">When can you serve?</label>
           <div class="presets" data-grid="volGrid">
-            <button type="button" class="tag" data-preset="12">Mornings</button>
-            <button type="button" class="tag" data-preset="4">Evenings</button>
-            <button type="button" class="tag" data-preset="1234">Any session</button>
+            <button type="button" class="tag" data-preset="1">Mornings</button>
+            <button type="button" class="tag" data-preset="3">Evenings</button>
+            <button type="button" class="tag" data-preset="123">Any session</button>
             <button type="button" class="tag" data-preset="">Clear</button>
           </div>
           <div class="grid" id="volGrid" aria-label="Pick the days and sessions you can cover"></div>
           <div class="plan" id="volPlan"></div>
-          <label class="check"><input type="checkbox" id="volSun" checked>I can also serve at the Sunday Thanksgiving services</label>
+          <label class="check"><input type="checkbox" id="volSun">I can also serve at the Sunday Thanksgiving services</label>
           <div class="actions">
             <button class="btn btn-gold" type="submit">Send via WhatsApp</button>
             <button class="btn btn-outline" type="button" data-copy-form="vol" id="volAlt">Copy</button>
@@ -619,7 +639,7 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
         <form class="form" id="testForm">
           <label class="f">Name (or “anonymous”)<input id="testName" required minlength="2" placeholder="Your name"></label>
           <label class="f">Your testimony<textarea id="testBody" required minlength="10" placeholder="What happened, and when"></textarea></label>
-          <label class="check"><input type="checkbox" id="testShare" checked>Happy for this to be shared in church and online</label>
+          <label class="check"><input type="checkbox" id="testShare">Happy for this to be shared in church and online</label>
           <div class="actions">
             <button class="btn btn-gold" type="submit">Send via WhatsApp</button>
             <button class="btn btn-outline" type="button" data-copy-form="test" id="testAlt">Copy</button>
@@ -680,7 +700,10 @@ const CONFIG = {
   pageUrl: "https://wci-lincoln.github.io/events/shiloh-2026/", // the public link for this page (used for the QR code and share buttons)
   start: "2026-12-08T17:00:00Z",                 // Opening Encounter Night, Lincoln (UK time is GMT in December)
   end:   "2026-12-13T14:00:00Z",                 // after the Sunday Thanksgiving services
-  venue: { name: "Moorland Community Centre", address: "Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH" },
+  venues: {                                      // each day in `days` names its venue by key
+    moorland: { name: "Moorland Community Centre", short: "Moorland", address: "Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH" },
+    bud: { name: "Bud Robinson Community Centre", short: "Bud Robinson", address: "Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS" }
+  },
   eventKey: "Shiloh 2026",                       // sent with every booking (used in email alerts)
   sheetUrl: "https://script.google.com/macros/s/AKfycbyaVz2ssEPCLdOksNEKumxVo6UOapD2tq68MbL256ToyMK1KtvtMblmqO6pVSZ2PHCN/exec", // this event's bookings workbook: Apps Script web app URL (see backend/SETUP.md). Empty = WhatsApp only
   giveUrl: "",                                   // church online giving page (the Give card stays hidden until this is set)
@@ -713,28 +736,26 @@ const CONFIG = {
     { role: "Everything else · call or text", value: "07732 200430" },// shirts, volunteering, general
     { role: "Email", value: "lincoln@winners-chapel.org.uk" }
   ],
-  // Lincoln programme, UK time. `block` ties an item to one of the four daily blocks (prayer, morning, classes, evening).
+  // Lincoln programme, UK time, following shiloh2026.org (WAT is one hour ahead of the UK in December).
+  // `venue` is a key from `venues`. `block` ties an item to one of the three daily blocks (morning, classes, evening).
   days: [
-    { key: "tue", label: "Tue", date: "8 Dec", items: [
+    { key: "tue", label: "Tue", date: "8 Dec", venue: "moorland", items: [
       { t: "5:00pm", what: "Evening Session · Encounter Night", sub: "Opening night", block: "evening" } ] },
-    { key: "wed", label: "Wed", date: "9 Dec", items: [
-      { t: "5:00am", what: "Shiloh Prayer Hour", sub: "Intercession, one hour", block: "prayer" },
-      { t: "6:15am", what: "Morning Session · Hour of Visitation", sub: "Four teaching sessions", block: "morning" },
-            { t: "11:30am", what: "Specialised Classes", sub: "Pick one class", block: "classes" },
-      { t: "5:00pm", what: "Evening Session · Encounter Night", sub: "Main evening session", block: "evening" } ] },
-    { key: "thu", label: "Thu", date: "10 Dec", items: [
-      { t: "5:00am", what: "Shiloh Prayer Hour", sub: "Intercession, one hour", block: "prayer" },
-      { t: "6:15am", what: "Morning Session · Hour of Visitation", sub: "Four teaching sessions", block: "morning" },
-            { t: "11:30am", what: "Specialised Classes", sub: "Pick one class", block: "classes" },
-      { t: "5:00pm", what: "Evening Session · Encounter Night", sub: "Main evening session", block: "evening" } ] },
-    { key: "fri", label: "Fri", date: "11 Dec", items: [
-      { t: "5:00am", what: "Shiloh Prayer Hour", sub: "Intercession, one hour", block: "prayer" },
-      { t: "6:15am", what: "Morning Session · Hour of Visitation", sub: "Four teaching sessions", block: "morning" },
-            { t: "11:30am", what: "Specialised Classes", sub: "Pick one class", block: "classes" },
-      { t: "5:00pm", what: "Victory Celebration Night", sub: "Friday evening session. Come to celebrate", block: "evening" } ] },
-    { key: "sat", label: "Sat", date: "12 Dec", items: [
-      { t: "5:00am", what: "Impartation Service", sub: "Saturday morning session, 5:00am UK time", block: "morning" } ] },
-    { key: "sun", label: "Sun", date: "13 Dec", items: [
+    { key: "wed", label: "Wed", date: "9 Dec", venue: "bud", items: [
+      { t: "6:00am", what: "Morning Session · Hour of Visitation", sub: "Four teaching sessions", block: "morning" },
+      { t: "11:30am", what: "Specialised Classes", sub: "Pick one class", block: "classes" },
+      { t: "6:00pm", what: "Evening Session · Encounter Night", sub: "Main evening session", block: "evening" } ] },
+    { key: "thu", label: "Thu", date: "10 Dec", venue: "moorland", items: [
+      { t: "6:00am", what: "Morning Session · Hour of Visitation", sub: "Four teaching sessions", block: "morning" },
+      { t: "11:30am", what: "Specialised Classes", sub: "Pick one class", block: "classes" },
+      { t: "6:00pm", what: "Evening Session · Encounter Night", sub: "Main evening session", block: "evening" } ] },
+    { key: "fri", label: "Fri", date: "11 Dec", venue: "moorland", items: [
+      { t: "6:00am", what: "Morning Session · Hour of Visitation", sub: "Four teaching sessions", block: "morning" },
+      { t: "11:30am", what: "Specialised Classes", sub: "Pick one class", block: "classes" },
+      { t: "6:00pm", what: "Victory Celebration Night", sub: "Friday evening session. Come to celebrate", block: "evening" } ] },
+    { key: "sat", label: "Sat", date: "12 Dec", venue: "moorland", items: [
+      { t: "6:00am", what: "Impartation Service", sub: "Saturday morning session, 6:00am UK time", block: "morning" } ] },
+    { key: "sun", label: "Sun", date: "13 Dec", venue: "moorland", items: [
       { t: "9:20am", what: "Shiloh Thanksgiving Service 1", sub: "Bring your invitees and new converts" },
       { t: "11:15am", what: "Shiloh Thanksgiving Service 2", sub: "Bring your invitees and new converts" } ] }
   ]
@@ -749,8 +770,35 @@ function setLink(el, url, soonText) {
   if (url) { el.href = url; el.removeAttribute("aria-disabled"); }
   else { el.href = "#"; el.setAttribute("aria-disabled", "true"); el.addEventListener("click", e => e.preventDefault()); if (soonText) el.textContent = soonText; }
 }
-const mapsUrl = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(CONFIG.venue.address);
-setLink($("#dirBtn"), mapsUrl); setLink($("#dirBtn2"), mapsUrl);
+/* ---------- venues ---------- */
+const PIN = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>`;
+const VENUES = CONFIG.venues, MAIN = CONFIG.days[0].venue;
+const OTHER_VENUES = Object.keys(VENUES).filter(k => k !== MAIN);
+const venueOf = d => VENUES[d.venue];
+const mapsUrl = v => "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(v.address);
+// The day people are getting ready for: from 9pm UK the page looks ahead to the next morning.
+function dayIndexNow() {
+  const i = Math.floor((Date.now() + 3 * 36e5 - Date.parse("2026-12-08T00:00:00Z")) / 864e5);
+  return Math.min(Math.max(i, 0), CONFIG.days.length - 1);
+}
+function setDirections() {
+  const v = venueOf(CONFIG.days[dayIndexNow()]);
+  $("#dirBtn").innerHTML = PIN + "Directions · " + v.short;
+  setLink($("#dirBtn"), mapsUrl(v));
+}
+setDirections(); setInterval(setDirections, 6e4);
+// When a venue is used, for its card: "Tue, Thu, Fri, Sat and Sun", or "Wed only" for the other venue.
+function venueWhen(k) {
+  const p = CONFIG.days.filter(d => d.venue === k).map(d => d.label);
+  return (p.length > 1 ? p.slice(0, -1).join(", ") + " and " + p[p.length - 1] : p[0]) + (k !== MAIN ? " only" : "");
+}
+function vcard(k, when, extra = "") {
+  const v = VENUES[k];
+  return `<div class="vcard${k !== MAIN ? " alt" : ""}"><span class="vwhen">${when}</span><b>${v.name}</b><span class="vaddr">${v.address.replace(v.name + ", ", "")}</span>${extra}</div>`;
+}
+const venueOrder = [MAIN, ...OTHER_VENUES];
+$("#heroVenues").innerHTML = venueOrder.map(k => vcard(k, venueWhen(k))).join("");
+$("#venueList").innerHTML = venueOrder.map(k => vcard(k, venueWhen(k), `<div class="actions"><button class="btn btn-outline" type="button" data-copy="${VENUES[k].address}">Copy address</button><a class="btn btn-gold" href="${mapsUrl(VENUES[k])}" target="_blank" rel="noopener">Open in Maps</a></div>`)).join("");
 setLink($("#giveBtn"), CONFIG.giveUrl); $("#give").hidden = !CONFIG.giveUrl;
 /* ---------- specialised class choice, one per class day ---------- */
 const CLASS_DAYS = [{ key: "Wed", label: "Wednesday" }, { key: "Thu", label: "Thursday" }, { key: "Fri", label: "Friday" }];
@@ -773,9 +821,8 @@ if (CONFIG.classes.length) {
 $("#shirtPrices").innerHTML = CONFIG.tshirtPrices.map(p => `<li><div><b>${p.item}</b>${p.note ? `<span>${p.note}</span>` : ""}</div><em>${p.price}</em></li>`).join("");
 setLink($("#testWatch"), CONFIG.testimoniesUrl);
 setLink($("#shareIg"), CONFIG.instagram);
-$("#factVenue").textContent = CONFIG.venue.address;
-$("#venueText").textContent = CONFIG.venue.address;
-const calUrl = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent("Shiloh 2026 — Far Above (WCI Lincoln)") + "&dates=20261208T170000Z/20261213T140000Z&location=" + encodeURIComponent(CONFIG.venue.address) + "&details=" + encodeURIComponent("Shiloh 2026, Lincoln viewing centre. Programme and bookings: " + (CONFIG.pageUrl || CONFIG.website));
+const otherVenueLines = OTHER_VENUES.map(k => venueWhen(k) + ": " + VENUES[k].address);
+const calUrl = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent("Shiloh 2026 — Far Above (WCI Lincoln)") + "&dates=20261208T170000Z/20261213T140000Z&location=" + encodeURIComponent(VENUES[MAIN].address) + "&details=" + encodeURIComponent("Shiloh 2026, Lincoln viewing centre. " + otherVenueLines.join(". ") + ". Every other day: " + VENUES[MAIN].name + ". Programme and bookings: " + (CONFIG.pageUrl || CONFIG.website));
 setLink($("#calBtn"), calUrl);
 
 const shareText = [
@@ -784,7 +831,8 @@ const shareText = [
   "Shiloh is the biggest week of our year at Winners Chapel Lincoln: six days of prayer, the Word and real encounters with God, broadcast from Canaanland and gathered here in Lincoln.",
   "",
   "🗓 Tuesday 8 to Sunday 13 December 2026",
-  "📍 " + CONFIG.venue.address,
+  "📍 " + VENUES[MAIN].address,
+  ...otherVenueLines.map(l => "📍 " + l),
   "✨ Theme: Far Above (Ephesians 2:6-8)",
   "",
   "Everything you need is on one page: the programme and times, free transport, specialised classes, Shiloh shirts and more:",
@@ -823,7 +871,7 @@ function tick() {
     $("#cdLabel").textContent = "Shiloh 2026 is on";
     $("#cdWhen").textContent = "Day " + day + " of 6";
     $("#bigstate").textContent = "Live now · Day " + day;
-    $("#cdState").textContent = "Come to the venue. Buses are running.";
+    $("#cdState").textContent = "Come to " + venueOf(CONFIG.days[dayIndexNow()]).name + ". Buses are running.";
     chip.classList.add("live"); chipText.textContent = "Live in Lincoln";
   } else {
     cd.dataset.phase = "over";
@@ -838,10 +886,9 @@ tick(); setInterval(tick, 1000);
 
 /* ---------- programme ---------- */
 const SESSIONS = [
-  { n: 1, key: "prayer",  name: "Prayer Hour",     short: "Prayer Hour", time: "5:00am" },
-  { n: 2, key: "morning", name: "Morning Session", short: "Morning",     time: "6:15am" },
-  { n: 3, key: "classes", name: "Specialised Classes", short: "Specialised Classes", time: "11:30am" },
-  { n: 4, key: "evening", name: "Evening Session", short: "Evening",     time: "5:00pm" }
+  { n: 1, key: "morning", name: "Morning Session", short: "Morning" },
+  { n: 2, key: "classes", name: "Specialised Classes", short: "Specialised Classes" },
+  { n: 3, key: "evening", name: "Evening Session", short: "Evening" }
 ];
 // Some sessions have their own name on a given day.
 function sessionName(d, sn, short) {
@@ -859,6 +906,8 @@ function pickDefaultDay() {
 }
 function renderDay(i) {
   $$(".day", daysEl).forEach((b, j) => b.setAttribute("aria-selected", String(i === j)));
+  const d = CONFIG.days[i], other = d.venue !== MAIN;
+  $("#dayVenue").innerHTML = vcard(d.venue, other ? d.label + " only" : d.label + " " + d.date, (other ? `<span class="vaddr">Every other day is at ${VENUES[MAIN].name}.</span>` : "") + `<a class="vlink" href="${mapsUrl(venueOf(d))}" target="_blank" rel="noopener">Directions</a>`);
   schedEl.innerHTML = CONFIG.days[i].items.map(it => `<li class="${it.quiet ? "quiet" : ""}"><time>${it.t}</time><div class="what"><b>${it.what}</b><span>${it.sub}</span></div></li>`).join("");
 }
 daysEl.innerHTML = CONFIG.days.map((d, i) => `<button class="day" role="tab" type="button" data-i="${i}">${d.label}<small>${d.date}</small></button>`).join("");
@@ -870,11 +919,11 @@ function buildGrid(id, defaults) {
   const g = document.getElementById(id);
   let html = `<div class="gh"></div>` + GRID_DAYS.map(d => `<div class="gh">${d.label}<small>${d.date.split(" ")[0]}</small></div>`).join("");
   SESSIONS.forEach(sn => {
-    html += `<div class="gl"><span>${sn.name}<small>${sn.time}</small></span></div>`;
+    html += `<div class="gl"><span>${sn.name}</span></div>`;
     GRID_DAYS.forEach(d => {
-      const has = d.items.some(it => it.block === sn.key);
-      html += has
-        ? `<label class="gc" title="${d.label} ${d.date}: ${sessionName(d, sn)}"><input type="checkbox" data-day="${d.key}" data-n="${sn.n}" aria-label="${d.label} ${sessionName(d, sn)}" ${defaults.includes(String(sn.n)) ? "checked" : ""}></label>`
+      const it = d.items.find(x => x.block === sn.key);
+      html += it
+        ? `<label class="gc" title="${d.label} ${d.date}, ${it.t}: ${sessionName(d, sn)}"><input type="checkbox" data-day="${d.key}" data-n="${sn.n}" aria-label="${d.label} ${sessionName(d, sn)}, ${it.t}" ${defaults.includes(String(sn.n)) ? "checked" : ""}><small>${it.t}</small></label>`
         : `<div class="gc none" aria-hidden="true"></div>`;
     });
   });
@@ -897,9 +946,9 @@ function showPlan(id) {
   const rows = GRID_DAYS.map(d => { const ns = pickedNames(id, d, true); return ns.length ? `<div><b>${d.label}</b><span>${ns.join(" · ")}</span></div>` : ""; }).join("");
   el.innerHTML = rows || "<span>Nothing picked yet. Tap Every session, or the boxes.</span>";
 }
-buildGrid("busGrid", ["1", "2", "3", "4"]);
+buildGrid("busGrid", []);
 // a hoodie has long sleeves, so the sleeve choice only shows for the polo
-$("#shirtItem").addEventListener("change", e => { const hoodie = e.target.value === "Hoodie"; $("#sleeveField").style.display = hoodie ? "none" : ""; $("#sleeveRow").style.gridTemplateColumns = hoodie ? "1fr" : ""; $("#shirtSleeve").value = hoodie ? "Long" : "Short"; });
+$("#shirtItem").addEventListener("change", e => { const hoodie = e.target.value === "Hoodie"; $("#sleeveField").style.display = hoodie ? "none" : ""; $("#sleeveRow").style.gridTemplateColumns = hoodie ? "1fr" : ""; $("#shirtSleeve").value = hoodie ? "Long" : ""; });
 buildGrid("volGrid", []);
 
 /* ---------- forms → WhatsApp / copy ---------- */
@@ -994,6 +1043,10 @@ const RULES = {
   bus: () => {
     if (!$$("#busGrid input:checked").length) return "Pick at least one session for your seat.";
     if ($("#busRoute").value.startsWith("Somewhere else") && !$("#busSuggest").value.trim()) return "Tell us where you would like to be picked up.";
+  },
+  shirt: () => {
+    if (!$("#colours [aria-pressed=true]")) return "Pick a colour.";
+    if (!$("#sizes [aria-pressed=true]")) return "Pick a size.";
   },
   vol: () => { if (!$$("#volGrid input:checked").length && !$("#volSun").checked) return "Pick at least one session you can serve."; },
   test: () => { if ($("#testBody").value.trim().length < 10) return "Tell us a little more about what happened."; }
