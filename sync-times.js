@@ -2,6 +2,7 @@
 // converted from West Africa Time to UK time, then rebuilds ./docs.
 //
 // Usage: node sync-times.js [--dry-run] [--track] [--from <site.json>]
+//        node sync-times.js --live-check     after a push: waits until the live page matches ./docs
 //   --dry-run  report what would change, write nothing
 //   --track    for the scheduled job: needs a clean working tree, keeps .sync-times-state.json and
 //              says when the job should stop (two days without a change, or the last synced session is over)
@@ -13,7 +14,8 @@
 // 11:15am) are local and never change here. Venues are not touched.
 //
 // Prints one JSON object. Exit codes: 0 done (see "changed"), 2 the official programme was not in the
-// expected shape, 3 the page source was not in the expected shape, 4 working tree not clean (--track).
+// expected shape, 3 the page source was not in the expected shape, 4 working tree not clean (--track),
+// 5 the live page did not match ./docs within three minutes (--live-check).
 const fs = require("fs");
 const path = require("path");
 const { execFileSync } = require("child_process");
@@ -69,7 +71,23 @@ function swap(src, re, to, what) {
   return src.replace(re, to);
 }
 
+// After a push: GitHub Pages takes a minute or so, so poll until the live page is byte-for-byte the built one.
+async function liveCheck() {
+  const built = fs.readFileSync(path.join(root, "docs", "shiloh-2026", "index.html"), "utf8");
+  const url = (built.match(/pageUrl:\s*"([^"]*)"/) || [])[1];
+  if (!url) finish(3, { live: false, error: "no pageUrl in the built page" });
+  for (let i = 0; i < 12; i++) {
+    try {
+      const res = await fetch(url + "?check=" + Date.now(), { headers: { "Cache-Control": "no-cache" }, signal: AbortSignal.timeout(20000) });
+      if (res.ok && (await res.text()) === built) finish(0, { live: true, url, waitedSeconds: i * 15 });
+    } catch (e) { /* try again */ }
+    await new Promise(r => setTimeout(r, 15000));
+  }
+  finish(5, { live: false, url, error: "the live page still differs from ./docs after three minutes" });
+}
+
 (async () => {
+  if (args.includes("--live-check")) return liveCheck();
   const now = new Date();
   let state = null;
   if (TRACK) {
