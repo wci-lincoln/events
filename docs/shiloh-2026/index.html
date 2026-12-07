@@ -326,7 +326,7 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
 
 <div class="wrap">
   <section class="countdown" id="countdown" data-phase="before" aria-live="polite">
-    <div class="label"><span id="cdLabel">Shiloh opens in</span><span id="cdWhen">Tue 8 Dec · 5:00pm</span></div>
+    <div class="label"><span id="cdLabel">Shiloh opens in</span><span id="cdWhen">Tue 8 Dec · 6:00pm</span></div>
     <div class="digits">
       <div class="unit"><b id="dd">--</b><small>Days</small></div>
       <div class="unit"><b id="hh">--</b><small>Hours</small></div>
@@ -726,7 +726,7 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
    ============================================================ */
 const CONFIG = {
   pageUrl: "https://wci-lincoln.github.io/events/shiloh-2026/", // the public link for this page (used for the QR code and share buttons)
-  start: "2026-12-08T17:00:00Z",                 // Opening Encounter Night, Lincoln (UK time is GMT in December)
+  start: "2026-12-08T18:00:00Z",                 // Opening Encounter Night, Lincoln (UK time is GMT in December)
   end:   "2026-12-13T14:00:00Z",                 // after the Sunday Thanksgiving services
   venues: {                                      // each day in `days` names its venue by key
     moorland: { name: "Moorland Community Centre", short: "Moorland", address: "Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH" },
@@ -768,7 +768,7 @@ const CONFIG = {
   // `venue` is a key from `venues`. `block` ties an item to one of the three daily blocks (morning, classes, evening).
   days: [
     { key: "tue", label: "Tue", date: "8 Dec", venue: "moorland", items: [
-      { t: "5:00pm", what: "Evening Session · Encounter Night", sub: "Opening night", block: "evening" } ] },
+      { t: "6:00pm", what: "Evening Session · Encounter Night", sub: "Opening night", block: "evening" } ] },
     { key: "wed", label: "Wed", date: "9 Dec", venue: "bud", items: [
       { t: "6:00am", what: "Morning Session · Hour of Visitation", sub: "Four teaching sessions", block: "morning" },
       { t: "11:30am", what: "Specialised Classes", sub: "Pick one class", block: "classes" },
@@ -850,7 +850,7 @@ $("#shirtPrices").innerHTML = CONFIG.tshirtPrices.map(p => `<li><div><b>${p.item
 setLink($("#testWatch"), CONFIG.testimoniesUrl);
 setLink($("#shareIg"), CONFIG.instagram);
 const otherVenueLines = OTHER_VENUES.map(k => venueWhen(k) + ": " + VENUES[k].address);
-const calUrl = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent("Shiloh 2026 — Far Above (WCI Lincoln)") + "&dates=20261208T170000Z/20261213T140000Z&location=" + encodeURIComponent(VENUES[MAIN].address) + "&details=" + encodeURIComponent("Shiloh 2026, Lincoln viewing centre. " + otherVenueLines.join(". ") + ". Every other day: " + VENUES[MAIN].name + ". Programme and bookings: " + (CONFIG.pageUrl || CONFIG.website));
+const calUrl = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent("Shiloh 2026 — Far Above (WCI Lincoln)") + "&dates=20261208T180000Z/20261213T140000Z&location=" + encodeURIComponent(VENUES[MAIN].address) + "&details=" + encodeURIComponent("Shiloh 2026, Lincoln viewing centre. " + otherVenueLines.join(". ") + ". Every other day: " + VENUES[MAIN].name + ". Programme and bookings: " + (CONFIG.pageUrl || CONFIG.website));
 setLink($("#calBtn"), calUrl);
 
 const shareText = [
