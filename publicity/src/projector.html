@@ -55,12 +55,14 @@
 #c .big { position:absolute; left:80px; top:220px; font-size:200px; line-height:.86; color:var(--crimson2); }
 #c .big span { color:var(--cream); }
 #c .live { position:absolute; left:84px; top:700px; font-size:44px; color:var(--crimson2); }
-#c .venue { position:absolute; right:80px; bottom:0; width:600px; height:600px; background:var(--ivory); color:var(--ink); padding:50px 54px; border-radius:8px 8px 0 0; }
+#c .venue { position:absolute; right:80px; bottom:0; width:600px; height:660px; background:var(--ivory); color:var(--ink); padding:50px 54px; border-radius:8px 8px 0 0; }
 #c .venue .label { color:var(--red); font-size:30px; }
-#c .venue b { display:block; font-size:66px; margin-top:16px; color:var(--crimson); }
-#c .venue span { display:block; font-size:42px; margin-top:18px; line-height:1.25; }
+#c .venue .v { margin-top:20px; padding:16px 22px 14px; background:#fff; border-left:10px solid var(--crimson); border-radius:6px; }
+#c .venue .v.alt { background:var(--gold-l); border-left-color:var(--ink); }
+#c .venue b { display:block; font-size:52px; line-height:.95; color:var(--crimson); }
+#c .venue span { display:block; font-size:36px; font-weight:600; margin-top:8px; line-height:1.15; }
 #c .venue em { display:block; font-family:var(--f-body); font-style:italic; font-weight:700; font-size:40px; line-height:1.25; margin-top:30px; color:var(--crimson); }
-#c .seal { right:40px; bottom:540px; }
+#c .seal { right:40px; bottom:600px; }
 
 /* D · the day */
 #d h1 { position:absolute; left:80px; top:160px; font-size:120px; color:var(--crimson); } #d h1 span { color:var(--red); }
@@ -139,7 +141,7 @@
     <div class="bar"><div class="emblem"><img src="logo.png" alt=""><div><b>Winners Chapel International</b><span>Lincoln</span></div></div><span class="tag">Viewing centre</span></div>
     <h1 class="display big" data-a="inL .9s 13.6s cubic-bezier(.2,.8,.2,1)">Tue 8 – Sun 13<br><span>December</span> 2026</h1>
     <div class="label live" data-a="fade .6s 14.6s">Live in Lincoln · every session</div>
-    <div class="venue" data-a="rise .9s 14.8s cubic-bezier(.2,.8,.2,1)"><div class="label">The venue</div><b class="display">Moorland Community Centre</b><span>Moorland Avenue<br>Lincoln LN6 7NH</span><em>Come expecting, and bring someone with you.</em></div>
+    <div class="venue" data-a="rise .9s 14.8s cubic-bezier(.2,.8,.2,1)"><div class="label">Two venues</div><div class="v"><b class="display">Moorland Community Centre</b><span>Tue, Thu, Fri, Sat, Sun<br>LN6 7NH</span></div><div class="v alt"><b class="display">Bud Robinson Community Centre</b><span>Wednesday only<br>LN5 8QS</span></div></div>
     <div class="seal" data-seal="200" data-a="pop .7s 15.8s cubic-bezier(.34,1.56,.64,1)"></div>
   </div>
 
@@ -147,21 +149,20 @@
     <div class="bar"><div class="emblem"><img src="logo.png" alt=""><div><b>Winners Chapel International</b><span>Lincoln</span></div></div></div>
     <h1 class="display" data-a="up .8s 20.1s cubic-bezier(.2,.8,.2,1)">A day at Shiloh <span>in Lincoln</span></h1>
     <div class="rows">
-      <div class="row" data-a="inL .7s 20.8s cubic-bezier(.2,.8,.2,1)"><div class="t">5:00<small>am</small></div><div><b>Shiloh Prayer Hour</b><span>Intercession, one hour</span></div></div>
-      <div class="row" data-a="inL .7s 21.4s cubic-bezier(.2,.8,.2,1)"><div class="t">6:15<small>am</small></div><div><b>Morning Session</b><span>Hour of Visitation, four teaching sessions</span></div></div>
+      <div class="row" data-a="inL .7s 20.8s cubic-bezier(.2,.8,.2,1)"><div class="t">6:00<small>am</small></div><div><b>Morning Session</b><span>Hour of Visitation, four teaching sessions</span></div></div>
       <div class="row" data-a="inL .7s 22s cubic-bezier(.2,.8,.2,1)"><div class="t">11:30<small>am</small></div><div><b>Specialised Classes</b><span>Seven to choose from, pick one</span></div></div>
-      <div class="row" data-a="inL .7s 22.6s cubic-bezier(.2,.8,.2,1)"><div class="t">5:00<small>pm</small></div><div><b>Evening Session</b><span>Encounter Night</span></div></div>
+      <div class="row" data-a="inL .7s 22.6s cubic-bezier(.2,.8,.2,1)"><div class="t">6:00<small>pm</small></div><div><b>Evening Session</b><span>Encounter Night</span></div></div>
     </div>
     <div class="hl" data-a="inR .9s 23.8s cubic-bezier(.2,.8,.2,1)"><div class="label">Not to be missed</div>
-      <div class="i" data-a="up .6s 24.6s"><b>Friday 11</b><i>Victory Celebration Night</i><em>5:00pm</em></div>
-      <div class="i" data-a="up .6s 25.1s"><b>Saturday 12</b><i>Impartation Service</i><em>5:00am UK time</em></div>
+      <div class="i" data-a="up .6s 24.6s"><b>Friday 11</b><i>Victory Celebration Night</i><em>6:00pm</em></div>
+      <div class="i" data-a="up .6s 25.1s"><b>Saturday 12</b><i>Impartation Service</i><em>6:00am UK time</em></div>
       <div class="i" data-a="up .6s 25.6s"><b>Sunday 13</b><i>Thanksgiving Services</i><em>9:20 and 11:15am</em></div></div>
   </div>
 
   <div class="scene ivory" id="e" data-a="wipeR .9s 28s cubic-bezier(.7,0,.2,1)">
     <div class="bar"><div class="emblem"><img src="logo.png" alt=""><div><b>Winners Chapel International</b><span>Lincoln</span></div></div><span class="tag">Free transport</span></div>
     <h1 class="display t1" data-a="up .9s 28.6s cubic-bezier(.2,.8,.2,1)">Free<br>bus</h1>
-    <div class="t2" data-a="fade .7s 29.6s">To every session, the 5:00am ones included.</div>
+    <div class="t2" data-a="fade .7s 29.6s">To every session, the 6:00am ones included.</div>
     <div class="ticket" data-a="up .9s 29.2s cubic-bezier(.2,.8,.2,1)"><div class="label">Pick-up points</div><ul>
       <li data-a="inL .5s 29.9s">Lincoln</li><li data-a="inL .5s 30.2s">Newark</li><li data-a="inL .5s 30.5s">Gainsborough</li><li data-a="inL .5s 30.8s">Grimsby</li></ul>
       <p data-a="fade .6s 31.4s">Book your seat on the Shiloh page. Got a car? Fill it on the way.</p></div>

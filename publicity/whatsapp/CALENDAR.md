@@ -15,7 +15,7 @@ The same messages are listed below if you would rather copy from here. The calen
 - **Round countdown days** (20, 15, 10, 7, 5, 3 and 1 days to go) use the countdown card.
 - **Every message** says who is inviting (Winners Chapel Lincoln), labels its facts (Date, Venue, Opens, Time) and ends with a
   plain line such as "Learn more at" or "Book your seat at" and the link.
-- **Send at 8:00pm** each evening, except opening day. Shiloh week is different: the 5:00am sessions need a night's notice,
+- **Send at 8:00pm** each evening, except opening day. Shiloh week is different: the 6:00am sessions need a night's notice,
   so each day's "Tomorrow at Shiloh" card goes out at 8:00pm the evening before. Tuesday 8 December has two posts: the opening
   night in the morning, and Wednesday's card at 8:00pm.
 - **Where the links go.** Transport posts open the free bus section, shirt posts open the shirt form, classes open the class
@@ -103,8 +103,10 @@ Image: `countdown/2026-11-18-20-days-square.png`
 
 Shiloh is six days of prayer, the Word and encounters with God, and Winners Chapel Lincoln invites you to all of it. Clear your week now so you can be in every session.
 
-*Opens:* Tuesday 8 December, 5:00pm
+*Opens:* Tuesday 8 December, 6:00pm
+
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
+*Wednesday 9 December only:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS
 
 Learn more at https://wci-lincoln.github.io/events/shiloh-2026/
 ```
@@ -116,7 +118,7 @@ Image: `05-bus-square.png`
 ```text
 *Nobody should miss Shiloh because of a lift.* 🚌
 
-Winners Chapel Lincoln is running a free bus to every session, including the 5:00am ones. Choose your pick-up point and the sessions you are coming to, then book your seat.
+Winners Chapel Lincoln is running a free bus to every session, including the 6:00am ones. Choose your pick-up point and the sessions you are coming to, then book your seat.
 
 *Pick-up points:*
 • Lincoln
@@ -125,7 +127,7 @@ Winners Chapel Lincoln is running a free bus to every session, including the 5:0
 • Grimsby
 
 *Runs:* every session, Tuesday 8 to Sunday 13 December
-*Takes you to:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
+*Takes you to:* the day's venue. Moorland Community Centre, LN6 7NH; on Wednesday 9 December, Bud Robinson Community Centre, LN5 8QS
 
 Book your seat at https://wci-lincoln.github.io/events/shiloh-2026/#transport
 ```
@@ -149,7 +151,9 @@ Shiloh 2026 at Winners Chapel Lincoln has seven specialised classes. Each one ta
 • Fathers and Mothers of Nations
 
 *Time:* 11:30am, Wednesday 9 to Friday 11 December
+
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
+*Wednesday 9 December only:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS
 
 Choose your class at https://wci-lincoln.github.io/events/shiloh-2026/#classes
 ```
@@ -172,7 +176,7 @@ Winners Chapel Lincoln needs volunteers for Shiloh 2026. Choose the unit you wan
 • Intercession
 • First aid
 
-*When:* any of the six days, Tuesday 8 to Sunday 13 December, up to four sessions a day
+*When:* any of the six days, Tuesday 8 to Sunday 13 December, up to three sessions a day
 
 Sign up at https://wci-lincoln.github.io/events/shiloh-2026/#volunteer
 ```
@@ -204,8 +208,10 @@ Image: `countdown/2026-11-23-15-days-square.png`
 
 Shiloh is the biggest week of the year at Winners Chapel Lincoln: six days, with the whole church together in one room. Who are you bringing with you?
 
-*Opens:* Tuesday 8 December, 5:00pm
+*Opens:* Tuesday 8 December, 6:00pm
+
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
+*Wednesday 9 December only:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS
 
 Learn more at https://wci-lincoln.github.io/events/shiloh-2026/
 ```
@@ -231,10 +237,12 @@ Image: none
 ```text
 *Travelling to Lincoln for Shiloh 2026?* 🏠
 
-If you are coming from out of town, or want to stay close for the 5:00am sessions, the hospitality team at Winners Chapel Lincoln can help. Tell us who is coming and for how long, and the team will come back to you with options.
+If you are coming from out of town, or want to stay close for the 6:00am sessions, the hospitality team at Winners Chapel Lincoln can help. Tell us who is coming and for how long, and the team will come back to you with options.
 
 *Date:* Tuesday 8 to Sunday 13 December 2026
+
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
+*Wednesday 9 December only:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS
 
 Tell us at https://wci-lincoln.github.io/events/shiloh-2026/#camping
 ```
@@ -249,7 +257,9 @@ Image: `06-classes-05.png`
 Winners Chapel Lincoln is running seven specialised classes at Shiloh 2026, and this is one of them. It is for entrepreneurs, professionals and job seekers believing God for a turnaround. If that is you, or someone you know, book a place.
 
 *Time:* 11:30am, Wednesday 9 to Friday 11 December
+
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
+*Wednesday 9 December only:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS
 
 Book your class at https://wci-lincoln.github.io/events/shiloh-2026/#classes
 ```
@@ -270,7 +280,7 @@ The free bus from Winners Chapel Lincoln runs to every session from four pick-up
 • Grimsby
 
 *Runs:* every session, Tuesday 8 to Sunday 13 December
-*Takes you to:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
+*Takes you to:* the day's venue. Moorland Community Centre, LN6 7NH; on Wednesday 9 December, Bud Robinson Community Centre, LN5 8QS
 
 Book your seat at https://wci-lincoln.github.io/events/shiloh-2026/#transport
 ```
@@ -284,8 +294,10 @@ Image: `countdown/2026-11-28-10-days-square.png`
 
 Winners Chapel Lincoln is getting ready to welcome you. The programme, the bookings and the directions are all on one page, so you can plan your week now.
 
-*Opens:* Tuesday 8 December, 5:00pm
+*Opens:* Tuesday 8 December, 6:00pm
+
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
+*Wednesday 9 December only:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS
 
 Learn more at https://wci-lincoln.github.io/events/shiloh-2026/
 ```
@@ -317,7 +329,7 @@ Image: `09-volunteer-square.png`
 
 Winners Chapel Lincoln needs volunteers in every unit, from driving and welcome to media, kitchen and first aid. Tell us the days and sessions you can cover and we will put you on a rota that fits your week.
 
-*When:* any of the six days, Tuesday 8 to Sunday 13 December, up to four sessions a day
+*When:* any of the six days, Tuesday 8 to Sunday 13 December, up to three sessions a day
 
 Sign up at https://wci-lincoln.github.io/events/shiloh-2026/#volunteer
 ```
@@ -331,8 +343,10 @@ Image: `countdown/2026-12-01-07-days-square.png`
 
 Next Tuesday, Winners Chapel Lincoln begins six days of prayer and the Word. Use this week to clear your diary and invite the people you love.
 
-*Opens:* Tuesday 8 December, 5:00pm
+*Opens:* Tuesday 8 December, 6:00pm
+
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
+*Wednesday 9 December only:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS
 
 Learn more at https://wci-lincoln.github.io/events/shiloh-2026/
 ```
@@ -347,12 +361,12 @@ Image: `04-programme-story.png`
 Shiloh 2026 at Winners Chapel Lincoln runs from Tuesday 8 to Sunday 13 December, and each day builds on the one before. This is what a full day looks like, so you can plan to be in every session.
 
 *A full day:*
-• Prayer Hour: 5:00am
-• Morning Session: 6:15am
+• Morning Session: 6:00am
 • Specialised Classes: 11:30am
-• Encounter Night: 5:00pm
+• Encounter Night: 6:00pm
 
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
+*Wednesday 9 December only:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS
 
 See the full programme at https://wci-lincoln.github.io/events/shiloh-2026/#programme
 ```
@@ -366,8 +380,10 @@ Image: `countdown/2026-12-03-05-days-square.png`
 
 Winners Chapel Lincoln is ready to welcome you. If there is anything you still need to sort out before Tuesday, you will find it on one page.
 
-*Opens:* Tuesday 8 December, 5:00pm
+*Opens:* Tuesday 8 December, 6:00pm
+
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
+*Wednesday 9 December only:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS
 
 Learn more at https://wci-lincoln.github.io/events/shiloh-2026/
 ```
@@ -382,7 +398,9 @@ Image: `07-invite-story.png`
 Shiloh at Winners Chapel Lincoln is free and open to everyone: family, friends, colleagues and neighbours. Think of one person who needs it and forward this message to them.
 
 *Date:* Tuesday 8 to Sunday 13 December 2026
+
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
+*Wednesday 9 December only:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS
 
 Learn more at https://wci-lincoln.github.io/events/shiloh-2026/
 ```
@@ -397,7 +415,9 @@ Image: `countdown/2026-12-05-03-days-square.png`
 Put Shiloh in your calendar now so you do not miss a session. The Winners Chapel Lincoln Shiloh page has a button that adds the whole week for you.
 
 *Date:* Tuesday 8 to Sunday 13 December 2026
+
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
+*Wednesday 9 December only:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS
 
 Add the week to your calendar at https://wci-lincoln.github.io/events/shiloh-2026/#programme
 ```
@@ -413,8 +433,10 @@ Image: `countdown/2026-12-06-02-days-square.png`
 
 Far Above is the theme of Shiloh 2026. Winners Chapel Lincoln invites you to come for all six days, and to bring someone with you.
 
-*Opens:* Tuesday 8 December, 5:00pm
+*Opens:* Tuesday 8 December, 6:00pm
+
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
+*Wednesday 9 December only:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS
 
 Learn more at https://wci-lincoln.github.io/events/shiloh-2026/
 ```
@@ -428,7 +450,7 @@ Image: `countdown/2026-12-07-01-days-square.png`
 
 If this is your first time at Winners Chapel Lincoln, come to the welcome desk at the entrance and someone will show you where to sit. Bring your Bible, a notebook and pen, and a warm layer for the early mornings.
 
-*Opens:* Tuesday 8 December, 5:00pm
+*Opens:* Tuesday 8 December, 6:00pm
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
 
 See what to expect at https://wci-lincoln.github.io/events/shiloh-2026/#arrive
@@ -439,9 +461,9 @@ See what to expect at https://wci-lincoln.github.io/events/shiloh-2026/#arrive
 Image: `today/2026-12-08-day-1-square.png`
 
 ```text
-*Shiloh 2026 opens today at 5:00pm.* 🔥
+*Shiloh 2026 opens today at 6:00pm.* 🔥
 
-Winners Chapel Lincoln begins six days of Shiloh this evening with the Opening Encounter Night. Arrive before 5:00pm, come expecting, and bring someone with you.
+Winners Chapel Lincoln begins six days of Shiloh this evening with the Opening Encounter Night. Arrive before 6:00pm, come expecting, and bring someone with you.
 
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
 
@@ -453,17 +475,16 @@ Learn more at https://wci-lincoln.github.io/events/shiloh-2026/
 Image: `tomorrow/2026-12-09-day-2-square.png`
 
 ```text
-*Tomorrow at Shiloh: the first full day.*
+*Tomorrow at Shiloh: the first full day, at Bud Robinson Community Centre.*
 
-Tomorrow is the first full day of Shiloh at Winners Chapel Lincoln, and it starts at 5:00am. Set your alarm tonight. 🙏
+Tomorrow is the first full day of Shiloh at Winners Chapel Lincoln, and it starts at 6:00am. For Wednesday only we meet at Bud Robinson Community Centre, not Moorland. Set your alarm tonight. 🙏
 
 *Wednesday 9 December*
-• Prayer Hour: 5:00am
-• Morning Session: 6:15am
+• Morning Session: 6:00am
 • Specialised Classes: 11:30am
-• Encounter Night: 5:00pm
+• Encounter Night: 6:00pm
 
-*Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
+*Venue:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS (Wednesday only)
 
 See the full programme at https://wci-lincoln.github.io/events/shiloh-2026/#programme
 ```
@@ -475,13 +496,12 @@ Image: `tomorrow/2026-12-10-day-3-square.png`
 ```text
 *Tomorrow at Shiloh: Thursday, day 3 of 6.*
 
-Shiloh continues at Winners Chapel Lincoln tomorrow. Each session builds on the one before, so plan to be in all four.
+Shiloh continues at Winners Chapel Lincoln tomorrow, back at Moorland Community Centre. Each session builds on the one before, so plan to be in all three.
 
 *Thursday 10 December*
-• Prayer Hour: 5:00am
-• Morning Session: 6:15am
+• Morning Session: 6:00am
 • Specialised Classes: 11:30am
-• Encounter Night: 5:00pm
+• Encounter Night: 6:00pm
 
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
 
@@ -495,13 +515,12 @@ Image: `tomorrow/2026-12-11-day-4-square.png`
 ```text
 *Tomorrow at Shiloh: Victory Celebration Night.* 🎉
 
-Friday at Winners Chapel Lincoln follows the full-day programme and ends with the Victory Celebration Night at 5:00pm. Come ready to celebrate.
+Friday at Winners Chapel Lincoln follows the full-day programme and ends with the Victory Celebration Night at 6:00pm. Come ready to celebrate.
 
 *Friday 11 December*
-• Prayer Hour: 5:00am
-• Morning Session: 6:15am
+• Morning Session: 6:00am
 • Specialised Classes: 11:30am
-• Victory Celebration Night: 5:00pm
+• Victory Celebration Night: 6:00pm
 
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
 
@@ -518,7 +537,7 @@ Image: `tomorrow/2026-12-12-day-5-square.png`
 Saturday has one session at Winners Chapel Lincoln, the Impartation Service, and it starts early. Set your alarm tonight and come ready to receive. 🙏
 
 *Date:* Saturday 12 December
-*Time:* 5:00am UK time
+*Time:* 6:00am UK time
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
 
 See the full programme at https://wci-lincoln.github.io/events/shiloh-2026/#programme

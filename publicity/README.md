@@ -38,7 +38,7 @@ right; and a footer with "Shiloh 2026 · Far Above" and the opening details. The
 church's own emblem from winnerschapellincoln.org.uk, bare on light grounds and in a white
 roundel on dark ones (`00-logo-colour.png`, `00-logo-white.png`).
 
-Times follow the guide's format (`5:00pm`, `9:20am`). The brand font files are not in the
+Times follow the guide's format (`6:00pm`, `9:20am`). The brand font files are not in the
 repository; drop them into `src/fonts/` (names in `src/fonts/README.md`) and re-render. Until
 then Google Fonts stand-ins are used: Bebas Neue for both Bebas faces, Montserrat for
 Gontserrat. The brand's signature script, Brother Signature, is not used on screen (see `BRAND.md`).
@@ -57,7 +57,7 @@ and on the phone; only the colours and sizes differ.
 | Files | What |
 | --- | --- |
 | `01-announce-story.png`, `02-announce-square.png`, `03-announce-fb-cover.png` | The announcement: Papa, the theme, dates, venue, QR. |
-| `04-programme-story.png` | A day at Shiloh: the four daily blocks and the special nights. |
+| `04-programme-story.png` | A day at Shiloh: the three daily blocks, the special nights and the two venues. |
 | `05-bus-square.png`, `08-delegates-square.png`, `09-volunteer-square.png` | Free bus, UK Foreign Delegates ("Go to Canaanland"), volunteers. |
 | `06-classes-00-cover.png` … `06-classes-07.png` | Classes carousel: cover plus one card per class. |
 | `07-invite-story.png` | First-person invite for members to repost. |

@@ -12,7 +12,9 @@
 //    volunteering, UK Foreign Delegates, staying nearby. Only the round countdown days (20, 15, 10, 7, 5, 3, 1 to go)
 //    interrupt them, and the softer posts (programme, invitation, theme) come in the last week.
 //  - Everything stated is already on the page. Times are written 9:20am, UK English, no hedges.
-//  - Shiloh week: the 5:00am sessions need a night's notice, so each day's card goes out at 8:00pm the evening before.
+//  - Shiloh week: the 6:00am sessions need a night's notice, so each day's card goes out at 8:00pm the evening before.
+//  - Two venues: Wednesday 9 December is at Bud Robinson Community Centre, every other day at Moorland Community Centre.
+//    A post about one day names that day's venue only (`where`); a post about the whole week names both.
 
 const BASE = "https://wci-lincoln.github.io/events/shiloh-2026/";
 const LINKS = {
@@ -36,20 +38,22 @@ const LINK_NAMES = {
 };
 
 const DATE = "*Date:* Tuesday 8 to Sunday 13 December 2026";
-const OPENS = "*Opens:* Tuesday 8 December, 5:00pm";
-const VENUE = "*Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH";
+const OPENS = "*Opens:* Tuesday 8 December, 6:00pm";
+const MOORLAND = "*Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH";
+const BUD = "*Venue:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS (Wednesday only)";
+const VENUE = MOORLAND + "\n*Wednesday 9 December only:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS";
 // A list is a label and bullets, so it reads as a list: *Prices:* then one "• item" per line.
 const list = (label, items, colon = true) => `*${label}${colon ? ":" : ""}*\n` + items.map(i => "• " + i).join("\n");
 const CHOOSE = list("Choose", ["Polo shirt or hoodie", "White, red or wine", "Men, women or kids (S to 4XL)"]);
 const PRICES = list("Prices", ["Hoodie - £15", "Polo, long sleeve - £12", "Polo, short sleeve - £10", "Children (0-9yrs) - £7"]);
 const PICKUPS = list("Pick-up points", ["Lincoln", "Newark", "Gainsborough", "Grimsby"]);
 const BUS_RUNS = "*Runs:* every session, Tuesday 8 to Sunday 13 December";
-const BUS_TO = "*Takes you to:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH";
-const SERVE_WHEN = "*When:* any of the six days, Tuesday 8 to Sunday 13 December, up to four sessions a day";
+const BUS_TO = "*Takes you to:* the day's venue. Moorland Community Centre, LN6 7NH; on Wednesday 9 December, Bud Robinson Community Centre, LN5 8QS";
+const SERVE_WHEN = "*When:* any of the six days, Tuesday 8 to Sunday 13 December, up to three sessions a day";
 const UNITS = list("Units", ["Driving", "Welcome", "Media", "Kitchen", "Set-up", "Intercession", "First aid"]);
 const CLASSES = list("Classes", ["Healing, Health and Wholeness", "Breaking Generational Curses", "Breaking Marital Siege", "Successful Christian Family", "Business and Career Breakthrough", "Keys to Academic Success", "Fathers and Mothers of Nations"]);
 const CLASS_TIME = "*Time:* 11:30am, Wednesday 9 to Friday 11 December";
-const DAY_ITEMS = ["Prayer Hour: 5:00am", "Morning Session: 6:15am", "Specialised Classes: 11:30am"];
+const DAY_ITEMS = ["Morning Session: 6:00am", "Specialised Classes: 11:30am"];
 
 // A post only carries facts that belong to its subject. A shirt post has items and prices, not an address. The venue goes
 // on posts about the event days themselves (countdowns, classes, the programme, the invitation, Shiloh week) and on the bus,
@@ -81,7 +85,7 @@ const POSTS = [
 
   { date: "2026-11-19", send: "8:00pm", type: "Free bus", image: "05-bus-square.png", link: "transport", verb: "Book your seat at",
     hook: "*Nobody should miss Shiloh because of a lift.* 🚌",
-    body: ["Winners Chapel Lincoln is running a free bus to every session, including the 5:00am ones. Choose your pick-up point and the sessions you are coming to, then book your seat."],
+    body: ["Winners Chapel Lincoln is running a free bus to every session, including the 6:00am ones. Choose your pick-up point and the sessions you are coming to, then book your seat."],
     facts: [PICKUPS], when: BUS_RUNS, where: BUS_TO },
 
   { date: "2026-11-20", send: "8:00pm", type: "Classes", image: "06-classes-00-cover.png", link: "classes", verb: "Choose your class at",
@@ -111,7 +115,7 @@ const POSTS = [
 
   { date: "2026-11-25", send: "8:00pm", type: "Stay nearby (text only)", image: null, link: "camping", verb: "Tell us at",
     hook: "*Travelling to Lincoln for Shiloh 2026?* 🏠",
-    body: ["If you are coming from out of town, or want to stay close for the 5:00am sessions, the hospitality team at Winners Chapel Lincoln can help. Tell us who is coming and for how long, and the team will come back to you with options."] },
+    body: ["If you are coming from out of town, or want to stay close for the 6:00am sessions, the hospitality team at Winners Chapel Lincoln can help. Tell us who is coming and for how long, and the team will come back to you with options."] },
 
   { date: "2026-11-26", send: "8:00pm", type: "Class spotlight", image: "06-classes-05.png", link: "classes", verb: "Book your class at",
     hook: "*Class spotlight: Business and Career Breakthrough.* 💼",
@@ -147,7 +151,7 @@ const POSTS = [
   { date: "2026-12-02", send: "8:00pm", type: "Programme", image: "04-programme-story.png", link: "programme", verb: "See the full programme at",
     hook: "*Plan your Shiloh week.*",
     body: ["Shiloh 2026 at Winners Chapel Lincoln runs from Tuesday 8 to Sunday 13 December, and each day builds on the one before. This is what a full day looks like, so you can plan to be in every session."],
-    facts: [list("A full day", [...DAY_ITEMS, "Encounter Night: 5:00pm"])], noDate: true },
+    facts: [list("A full day", [...DAY_ITEMS, "Encounter Night: 6:00pm"])], noDate: true },
 
   { date: "2026-12-03", send: "8:00pm", type: "Countdown · 5 days", image: "countdown/2026-12-03-05-days-square.png", link: "home", verb: "Learn more at",
     hook: "*5 days to Shiloh 2026.* 🔥",
@@ -171,38 +175,38 @@ const POSTS = [
   { date: "2026-12-07", send: "8:00pm", type: "Countdown · 1 day", image: "countdown/2026-12-07-01-days-square.png", link: "arrive", verb: "See what to expect at",
     hook: "*Shiloh 2026 opens tomorrow evening.* 🔥",
     body: ["If this is your first time at Winners Chapel Lincoln, come to the welcome desk at the entrance and someone will show you where to sit. Bring your Bible, a notebook and pen, and a warm layer for the early mornings."],
-    opens: true, noDate: true },
+    opens: true, noDate: true, where: MOORLAND },
 
   // Shiloh week. The opening night is a morning post; every other day's card goes out the evening before.
   { date: "2026-12-08", send: "8:00am", type: "Opening day", image: "today/2026-12-08-day-1-square.png", link: "home", verb: "Learn more at",
-    hook: "*Shiloh 2026 opens today at 5:00pm.* 🔥",
-    body: ["Winners Chapel Lincoln begins six days of Shiloh this evening with the Opening Encounter Night. Arrive before 5:00pm, come expecting, and bring someone with you."],
-    noDate: true },
+    hook: "*Shiloh 2026 opens today at 6:00pm.* 🔥",
+    body: ["Winners Chapel Lincoln begins six days of Shiloh this evening with the Opening Encounter Night. Arrive before 6:00pm, come expecting, and bring someone with you."],
+    noDate: true, where: MOORLAND },
 
   { date: "2026-12-08", send: "8:00pm", type: "Tomorrow · Wednesday", image: "tomorrow/2026-12-09-day-2-square.png", link: "programme", verb: "See the full programme at",
-    hook: "*Tomorrow at Shiloh: the first full day.*",
-    body: ["Tomorrow is the first full day of Shiloh at Winners Chapel Lincoln, and it starts at 5:00am. Set your alarm tonight. 🙏"],
-    facts: [list("Wednesday 9 December", [...DAY_ITEMS, "Encounter Night: 5:00pm"], false)], noDate: true },
+    hook: "*Tomorrow at Shiloh: the first full day, at Bud Robinson Community Centre.*",
+    body: ["Tomorrow is the first full day of Shiloh at Winners Chapel Lincoln, and it starts at 6:00am. For Wednesday only we meet at Bud Robinson Community Centre, not Moorland. Set your alarm tonight. 🙏"],
+    facts: [list("Wednesday 9 December", [...DAY_ITEMS, "Encounter Night: 6:00pm"], false)], noDate: true, where: BUD },
 
   { date: "2026-12-09", send: "8:00pm", type: "Tomorrow · Thursday", image: "tomorrow/2026-12-10-day-3-square.png", link: "programme", verb: "See the full programme at",
     hook: "*Tomorrow at Shiloh: Thursday, day 3 of 6.*",
-    body: ["Shiloh continues at Winners Chapel Lincoln tomorrow. Each session builds on the one before, so plan to be in all four."],
-    facts: [list("Thursday 10 December", [...DAY_ITEMS, "Encounter Night: 5:00pm"], false)], noDate: true },
+    body: ["Shiloh continues at Winners Chapel Lincoln tomorrow, back at Moorland Community Centre. Each session builds on the one before, so plan to be in all three."],
+    facts: [list("Thursday 10 December", [...DAY_ITEMS, "Encounter Night: 6:00pm"], false)], noDate: true, where: MOORLAND },
 
   { date: "2026-12-10", send: "8:00pm", type: "Tomorrow · Friday", image: "tomorrow/2026-12-11-day-4-square.png", link: "programme", verb: "See the full programme at",
     hook: "*Tomorrow at Shiloh: Victory Celebration Night.* 🎉",
-    body: ["Friday at Winners Chapel Lincoln follows the full-day programme and ends with the Victory Celebration Night at 5:00pm. Come ready to celebrate."],
-    facts: [list("Friday 11 December", [...DAY_ITEMS, "Victory Celebration Night: 5:00pm"], false)], noDate: true },
+    body: ["Friday at Winners Chapel Lincoln follows the full-day programme and ends with the Victory Celebration Night at 6:00pm. Come ready to celebrate."],
+    facts: [list("Friday 11 December", [...DAY_ITEMS, "Victory Celebration Night: 6:00pm"], false)], noDate: true, where: MOORLAND },
 
   { date: "2026-12-11", send: "8:00pm", type: "Tomorrow · Saturday", image: "tomorrow/2026-12-12-day-5-square.png", link: "programme", verb: "See the full programme at",
     hook: "*Tomorrow at Shiloh: the Impartation Service.*",
     body: ["Saturday has one session at Winners Chapel Lincoln, the Impartation Service, and it starts early. Set your alarm tonight and come ready to receive. 🙏"],
-    facts: ["*Date:* Saturday 12 December", "*Time:* 5:00am UK time"], noDate: true },
+    facts: ["*Date:* Saturday 12 December", "*Time:* 6:00am UK time"], noDate: true, where: MOORLAND },
 
   { date: "2026-12-12", send: "8:00pm", type: "Tomorrow · Sunday", image: "tomorrow/2026-12-13-day-6-square.png", link: "home", verb: "Learn more at",
     hook: "*Tomorrow at Shiloh: Thanksgiving Sunday.* 🙏",
     body: ["Shiloh 2026 closes at Winners Chapel Lincoln with two Thanksgiving Services. Bring your invitees and new converts. Everyone coming for the first time will be warmly welcomed."],
-    facts: [list("Sunday 13 December", ["Shiloh Thanksgiving Service 1: 9:20am", "Shiloh Thanksgiving Service 2: 11:15am"], false)], noDate: true },
+    facts: [list("Sunday 13 December", ["Shiloh Thanksgiving Service 1: 9:20am", "Shiloh Thanksgiving Service 2: 11:15am"], false)], noDate: true, where: MOORLAND },
 
   { date: "2026-12-13", send: "3:00pm", type: "Thank you · testimonies (text only)", image: null, link: "testimonies", verb: "Share your testimony at",
     hook: "*Thank you, Lord, for Shiloh 2026.* 🙌",

@@ -2,22 +2,29 @@
 <style>
 .frame { width:1080px; height:1920px; padding:0; }
 .head { background:linear-gradient(180deg, var(--crimson), var(--crimson2)); color:var(--cream); padding:80px 80px 60px; position:relative; }
-.head .label { color:var(--gold-l); font-size:26px; margin-top:70px; }
+.head .label { color:var(--gold-l); font-size:26px; margin-top:50px; }
 .head h1 { font-size:112px; margin-top:12px; color:var(--cream); }
 .head h1 span { color:var(--gold-l); }
-.body { padding:50px 80px 70px; display:flex; flex-direction:column; flex:1; }
-.row { display:grid; grid-template-columns:250px 1fr; align-items:center; gap:30px; padding:28px 0; border-bottom:1px solid rgba(27,6,8,.18); }
+.body { padding:40px 80px 70px; display:flex; flex-direction:column; flex:1; }
+.row { display:grid; grid-template-columns:250px 1fr; align-items:center; gap:30px; padding:22px 0; border-bottom:1px solid rgba(27,6,8,.18); }
 .row:first-child { border-top:3px solid var(--gold); }
 .row .t { font-family:var(--f-display); font-size:66px; color:var(--red); line-height:1; }
 .row .t small { font-size:.42em; letter-spacing:.06em; margin-left:4px; }
 .row b { display:block; font-family:var(--f-info); font-weight:800; font-size:42px; letter-spacing:.02em; text-transform:uppercase; color:var(--ink); line-height:1; }
 .row span { display:block; font-size:24px; color:rgba(27,6,8,.7); margin-top:8px; }
-.hl { margin-top:40px; background:var(--red); color:var(--cream); padding:34px 40px; border-radius:6px; display:grid; gap:14px; }
+.hl { margin-top:30px; background:var(--red); color:var(--cream); padding:34px 40px; border-radius:6px; display:grid; gap:14px; }
 .hl .label { color:var(--gold-l); font-size:18px; margin-bottom:6px; }
 .hl div.i { display:grid; grid-template-columns:120px 1fr auto; gap:18px; align-items:baseline; font-family:var(--f-info); font-size:32px; font-weight:600; }
 .hl div.i b { color:var(--gold-l); font-weight:800; } .hl div.i i { font-style:normal; font-weight:800; text-transform:uppercase; letter-spacing:.03em; } .hl div.i em { font-style:normal; opacity:.85; font-size:26px; }
-.foot { margin-top:auto; display:flex; align-items:center; gap:30px; }
-.qr { width:220px; height:220px; flex:none; }
+/* the two venues: Moorland reads crimson, the Wednesday venue reads gold, as on the page */
+.where { margin-top:26px; display:grid; gap:10px; } .where .label { color:var(--red); font-size:18px; }
+.where .v { background:#fff; border:1px solid rgba(27,6,8,.18); border-left:10px solid var(--crimson); border-radius:8px; padding:12px 24px 10px; }
+.where .v b { display:inline-block; font-family:var(--f-info); font-weight:800; font-size:20px; letter-spacing:.14em; text-transform:uppercase; background:var(--crimson); color:var(--cream); border-radius:999px; padding:5px 16px 3px; }
+.where .v i { display:block; font-style:normal; font-family:var(--f-info); font-weight:800; font-size:36px; letter-spacing:.02em; text-transform:uppercase; color:var(--ink); line-height:1.05; margin-top:10px; }
+.where .v em { display:block; font-style:normal; font-size:24px; color:rgba(27,6,8,.75); margin-top:4px; }
+.where .v.alt { background:rgba(217,169,59,.22); border-color:var(--gold); border-left-color:var(--gold); } .where .v.alt b { background:var(--gold); color:var(--ink); }
+.foot { margin-top:auto; padding-top:26px; display:flex; align-items:center; gap:30px; }
+.qr { width:200px; height:200px; flex:none; }
 .foot .cta { font-size:38px; color:var(--crimson); }
 .foot .sub { font-size:24px; color:rgba(27,6,8,.75); margin-top:10px; line-height:1.3; }
 .seal { right:70px; bottom:-90px; }
@@ -27,16 +34,18 @@
   <div class="content">
     <div class="head"><div class="bar"><div class="emblem"><img src="logo.png" alt=""><div><b>Winners Chapel International</b><span>Lincoln</span></div></div><span class="tag">Viewing centre</span></div><div class="label">Shiloh 2026 · Far Above</div><h1 class="display">A day at Shiloh<br><span>in Lincoln</span></h1><div class="seal" data-seal="220"></div></div>
     <div class="body">
-      <div class="row"><div class="t">5:00<small>AM</small></div><div><b>Shiloh Prayer Hour</b><span>Intercession, one hour</span></div></div>
-      <div class="row"><div class="t">6:15<small>AM</small></div><div><b>Morning Session</b><span>Hour of Visitation, four teaching sessions</span></div></div>
+      <div class="row"><div class="t">6:00<small>AM</small></div><div><b>Morning Session</b><span>Hour of Visitation, four teaching sessions</span></div></div>
       <div class="row"><div class="t">11:30<small>AM</small></div><div><b>Specialised Classes</b><span>Seven to choose from, pick one</span></div></div>
-      <div class="row"><div class="t">5:00<small>PM</small></div><div><b>Evening Session</b><span>Encounter Night</span></div></div>
+      <div class="row"><div class="t">6:00<small>PM</small></div><div><b>Evening Session</b><span>Encounter Night</span></div></div>
       <div class="hl"><div class="label">Not to be missed</div>
-        <div class="i"><b>Tue 8</b><i>Opening Encounter Night</i><em>5:00pm</em></div>
-        <div class="i"><b>Fri 11</b><i>Victory Celebration Night</i><em>5:00pm</em></div>
-        <div class="i"><b>Sat 12</b><i>Impartation Service</i><em>5:00am UK time</em></div>
+        <div class="i"><b>Tue 8</b><i>Opening Encounter Night</i><em>6:00pm</em></div>
+        <div class="i"><b>Fri 11</b><i>Victory Celebration Night</i><em>6:00pm</em></div>
+        <div class="i"><b>Sat 12</b><i>Impartation Service</i><em>6:00am UK time</em></div>
         <div class="i"><b>Sun 13</b><i>Thanksgiving Services</i><em>9:20 and 11:15am</em></div></div>
-      <div class="foot"><div class="qr"><img src="qr.svg" alt=""></div><div><div class="cond cta">Be in every session</div><div class="sub">Full programme, free transport and class booking. Moorland Community Centre, Lincoln LN6 7NH.</div></div></div>
+      <div class="where"><div class="label">Where</div>
+        <div class="v"><b>Tue, Thu, Fri, Sat, Sun</b><i>Moorland Community Centre</i><em>Moorland Avenue, Lincoln LN6 7NH</em></div>
+        <div class="v alt"><b>Wed only</b><i>Bud Robinson Community Centre</i><em>Maple Street, Lincoln LN5 8QS</em></div></div>
+      <div class="foot"><div class="qr"><img src="qr.svg" alt=""></div><div><div class="cond cta">Be in every session</div><div class="sub">Full programme, directions, free transport and class booking.</div></div></div>
     </div>
   </div>
 </div>

@@ -28,8 +28,8 @@ const LAUNCH = "01 Launch - announcement and theme", PROG = "02 Programme and in
   COUNTDOWN = "01 Daily countdown - 8 Nov to 8 Dec", WEEK = "02 Shiloh week - Today at Shiloh";
 
 const CAPTIONS = {
-  announce: `Join us for Shiloh 2026 in Lincoln. 🔥 Far Above: Tuesday 8 to Sunday 13 December, every session live at Moorland Community Centre, LN6 7NH. Programme, free transport, specialised classes and more on one page. Scan or tap the link in bio. Come expecting, and bring someone with you.`,
-  programme: `A day at Shiloh in Lincoln: 5:00am Shiloh Prayer Hour, 6:15am Hour of Visitation, 11:30am Specialised Classes, 5:00pm Encounter Night. Friday is Victory Celebration Night. Saturday 5:00am is the Impartation Service. Sunday, two Thanksgiving Services. Be in every one.`,
+  announce: `Join us for Shiloh 2026 in Lincoln. 🔥 Far Above: Tuesday 8 to Sunday 13 December, every session live at Moorland Community Centre, LN6 7NH (Wednesday only: Bud Robinson Community Centre, LN5 8QS). Programme, free transport, specialised classes and more on one page. Scan or tap the link in bio. Come expecting, and bring someone with you.`,
+  programme: `A day at Shiloh in Lincoln: 6:00am Hour of Visitation, 11:30am Specialised Classes, 6:00pm Encounter Night. Friday is Victory Celebration Night. Saturday 6:00am is the Impartation Service. Wednesday is at Bud Robinson Community Centre, LN5 8QS; every other day at Moorland Community Centre, LN6 7NH. Sunday, two Thanksgiving Services. Be in every one.`,
   bus: `Nobody should miss Shiloh because of a lift. Free buses to every session from Lincoln, Newark, Gainsborough and Grimsby. Book your seat on the page. Got a car? Fill it on the way.`,
   classes: `Seven specialised classes, 11:30am Wednesday to Friday. Pick the one you need, or a different one each day. Swipe for what each class is about, then book your place.`,
   invite: `I'm going to Shiloh 2026, and I'd love you to come with me. Six days of prayer, the Word and real encounters with God, right here in Lincoln. Everything you need is one scan away. I'll save you a seat. 🙏`,
@@ -37,8 +37,8 @@ const CAPTIONS = {
   volunteer: `Shiloh in Lincoln runs on people like you. Driving, welcome, media, hospitality, children, protocol, set-up, outreach, intercession, first aid. Pick your unit and the sessions you can cover. Sign up on the page.`,
   numbers: `6 days. 4 sessions a day. 7 specialised classes. 1 encounter that changes everything. Shiloh 2026 in Lincoln, 8 to 13 December.`,
   scan: `Everything about Shiloh in Lincoln is one scan away: programme, free transport, classes, volunteering. ${URL}`,
-  countdown: n => n === 0 ? `It starts tonight. Opening Encounter Night, 5:00pm, Moorland Community Centre. Come expecting, and bring someone with you.`
-    : `${n} ${n === 1 ? "day" : "days"} to Shiloh 2026. Opens Tuesday 8 December, 5:00pm, Moorland Community Centre. Clear the week, come to every session, and bring someone.`,
+  countdown: n => n === 0 ? `It starts tonight. Opening Encounter Night, 6:00pm, Moorland Community Centre. Come expecting, and bring someone with you.`
+    : `${n} ${n === 1 ? "day" : "days"} to Shiloh 2026. Opens Tuesday 8 December, 6:00pm, Moorland Community Centre. Clear the week, come to every session, and bring someone.`,
 };
 // What else goes out on a given day, beside the countdown: [short label, instruction, ...folders in "1 Reusable"].
 const CLASS_DAYS = ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18"];
@@ -53,7 +53,7 @@ const EXTRA = {
   "2026-11-29": ["Free bus card again", "Post 05-bus-square.png again. Bookings close in on the page.", CALLS],
   "2026-12-01": ["Programme story, by the numbers", "One week to go. Post 04-programme-story.png and 22-by-the-numbers.gif (or .mp4) with the Programme and By the numbers captions.", PROG],
   "2026-12-05": ["Scan-me story, profile badge", "Post 21-scan-me-story.mp4 on status. Ask members to switch their profile picture to 10-profile-badge.png for Shiloh week.", PROG, BADGE],
-  "2026-12-07": ["Programme story again", "Post 04-programme-story.png again, and remind everyone it starts tomorrow at 5:00pm.", PROG],
+  "2026-12-07": ["Programme story again", "Post 04-programme-story.png again, and remind everyone it starts tomorrow at 6:00pm.", PROG],
 };
 for (const [i, iso] of CLASS_DAYS.entries()) EXTRA[iso] = [`Class of the day: 06-classes-${pad(i + 1)}`, `Class of the day on status: 06-classes-${pad(i + 1)}.png with the Classes caption.`, CLASSES];
 
@@ -85,7 +85,7 @@ ${CAPTIONS.countdown(d.n)}
 ${HASH}
 ${extra ? `\nALSO TODAY\n${extra[1]}\nFiles in: ${extra.slice(2).map(x => `"${S_RE}/${x}"`).join(" and ")}\n` : ""}`);
 }
-const TODAY = [["Tue 8 Dec", "Opening Encounter Night, 5:00pm"], ["Wed 9 Dec", "full day"], ["Thu 10 Dec", "full day"], ["Fri 11 Dec", "Victory Celebration Night"], ["Sat 12 Dec", "Impartation Service, 5:00am"], ["Sun 13 Dec", "Thanksgiving Services"]];
+const TODAY = [["Tue 8 Dec", "Opening Encounter Night, 6:00pm"], ["Wed 9 Dec", "full day at Bud Robinson Community Centre"], ["Thu 10 Dec", "full day"], ["Fri 11 Dec", "Victory Celebration Night"], ["Sat 12 Dec", "Impartation Service, 6:00am"], ["Sun 13 Dec", "Thanksgiving Services"]];
 for (let d = 1; d <= 6; d++) for (const size of ["square", "story"]) copy(`today/2026-12-${pad(7 + d)}-day-${d}-${size}.png`, D(WEEK));
 
 write(SOCIAL, "READ ME FIRST.md", `
@@ -156,7 +156,7 @@ Hashtags for Instagram and TikTok: \`${HASH}\`
 
 **Countdown.** ${CAPTIONS.countdown(16)} (Change the number to the day.)
 
-**Shiloh week (morning post).** Today at Shiloh: ${TODAY.map(t => `${t[0]}, ${t[1]}`).join("; ")}. Every session at Moorland Community Centre. Be in all of them, and bring someone.
+**Shiloh week (morning post).** Today at Shiloh: ${TODAY.map(t => `${t[0]}, ${t[1]}`).join("; ")}. Wednesday is at Bud Robinson Community Centre, Maple Street, LN5 8QS; every other day is at Moorland Community Centre, LN6 7NH. Be in every session, and bring someone.
 `);
 
 /* ---------- Church projection ---------- */

@@ -78,7 +78,7 @@ The same messages are listed below if you would rather copy from here. The calen
 - **Round countdown days** (20, 15, 10, 7, 5, 3 and 1 days to go) use the countdown card.
 - **Every message** says who is inviting (Winners Chapel Lincoln), labels its facts (Date, Venue, Opens, Time) and ends with a
   plain line such as "Learn more at" or "Book your seat at" and the link.
-- **Send at 8:00pm** each evening, except opening day. Shiloh week is different: the 5:00am sessions need a night's notice,
+- **Send at 8:00pm** each evening, except opening day. Shiloh week is different: the 6:00am sessions need a night's notice,
   so each day's "Tomorrow at Shiloh" card goes out at 8:00pm the evening before. Tuesday 8 December has two posts: the opening
   night in the morning, and Wednesday's card at 8:00pm.
 - **Where the links go.** Transport posts open the free bus section, shirt posts open the shirt form, classes open the class
