@@ -136,6 +136,8 @@ h1.eyebrow { margin: 6px 0 0; }
 .countdown[data-phase="next"] .digits { display: none; }
 .countdown[data-phase="next"] .bigstate { display: block; }
 .countdown .bigstate { text-wrap: balance; }
+.countdown[data-phase="live"] #cdLabel::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #fff; margin-right: 8px; vertical-align: 1px; animation: livedot 1.4s ease-in-out infinite; }
+@keyframes livedot { 50% { opacity: .35; } }
 .countdown .state .when { display: block; font-family: var(--font-cond); font-weight: 800; font-size: 18px; letter-spacing: 0.04em; line-height: 1.25; }
 .countdown .bigstate { display: none; font-family: var(--font-display); font-weight: 800; font-size: clamp(30px, 8vw, 46px); line-height: 1.05; text-transform: none; margin-top: 8px; position: relative; }
 .countdown[data-phase="live"] .bigstate, .countdown[data-phase="over"] .bigstate { display: block; }
@@ -296,7 +298,7 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
 .dock a svg { width: 20px; height: 20px; color: var(--gold); }
 .dock a:hover { background: rgba(243,210,122,.08); }
 
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .tile .chev { transition: none; } .chip.live .dot { animation: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .tile .chev { transition: none; } .chip.live .dot { animation: none; } .countdown[data-phase="live"] #cdLabel::before { animation: none; } }
 </style>
 
 <div class="band"><div class="col">
@@ -827,8 +829,9 @@ const TIMELINE = CONFIG.days.flatMap((d, di) => d.items.map((it, k) => {
   let end = until ? ukMs(d.date, until) : start + 2 * 36e5;
   if (following) end = Math.min(end, ukMs(d.date, following.t));
   if (end <= start) end = start + 2 * 36e5;
-  return { di, d, it, start, end };
+  return { di, d, it, start, end, endKnown: !!until };
 }));
+const ukTime = ms => { const t = new Date(ms), h = t.getUTCHours(); return (h % 12 || 12) + ":" + String(t.getUTCMinutes()).padStart(2, "0") + (h < 12 ? "am" : "pm"); };
 TIMELINE[TIMELINE.length - 1].end = Math.max(TIMELINE[TIMELINE.length - 1].end, Date.parse(CONFIG.end));
 // The session on now, the next one to start, and the last one to finish.
 function whereNow(now) {
@@ -926,22 +929,24 @@ function tick() {
   } else if (now < endMs) {
     // In Shiloh week: "Live now" only while a session is on. Between sessions and overnight, say what is next, when and where.
     const w = whereNow(now), s = w.cur || w.next, day = s.di + 1, of = "Day " + day + " of " + CONFIG.days.length;
+    // Both cards read the same way, one fact per line: what (big), when, where.
+    const name = s.it.what.split(" · ").pop();
     if (w.cur) {
+      const card = `<span class="when">On now${s.endKnown ? ", until " + ukTime(s.end) : ""}</span>${venueOf(s.d).name}`;
       cd.dataset.phase = "live";
-      $("#cdLabel").textContent = "Shiloh 2026 is on";
+      $("#cdLabel").textContent = "Live now";
       $("#cdWhen").textContent = of;
-      $("#bigstate").textContent = "Live now · Day " + day;
-      $("#cdState").textContent = "Happening now at " + venueOf(s.d).name + ": " + s.it.what + ".";
+      $("#bigstate").textContent = name;
+      if ($("#cdState").innerHTML !== card) $("#cdState").innerHTML = card;
       chip.classList.add("live"); chipText.textContent = "Live in Lincoln";
     } else {
       const mins = Math.ceil((s.start - now) / 6e4), gap = Math.floor(s.start / 864e5) - Math.floor(now / 864e5);
-      // One fact per line: what (big), when, where.
       const when = (gap === 0 ? "Today" : gap === 1 ? "Tomorrow" : s.d.label + " " + s.d.date) + ", " + s.it.t + (mins <= 60 ? " · in " + mins + (mins === 1 ? " minute" : " minutes") : "");
       const card = `<span class="when">${when}</span>${venueOf(s.d).name}`;
       cd.dataset.phase = "next";
       $("#cdLabel").textContent = "Up next";
       $("#cdWhen").textContent = of;
-      $("#bigstate").textContent = s.it.what.split(" · ").pop();
+      $("#bigstate").textContent = name;
       if ($("#cdState").innerHTML !== card) $("#cdState").innerHTML = card;
       chip.classList.remove("live"); chipText.textContent = of;
     }
