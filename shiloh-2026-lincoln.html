@@ -105,8 +105,8 @@ h1.eyebrow { margin: 6px 0 0; }
 .countdown[data-phase="live"] { background: linear-gradient(160deg, #3fbf7f, #1f8f5a); color: #fff; }
 .countdown[data-phase="live"] .unit, .countdown[data-phase="over"] .unit { display: none; }
 .countdown[data-phase="live"] .digits, .countdown[data-phase="over"] .digits { display: none; }
-.countdown[data-phase="next"] .digits { grid-template-columns: repeat(3, 1fr); }
-.countdown[data-phase="next"] .unit:first-child { display: none; }
+.countdown[data-phase="next"] .digits { display: none; }
+.countdown[data-phase="next"] .bigstate { display: block; }
 .countdown .bigstate { display: none; font-family: var(--font-display); font-weight: 800; font-size: clamp(30px, 8vw, 46px); line-height: 1.05; text-transform: none; margin-top: 8px; position: relative; }
 .countdown[data-phase="live"] .bigstate, .countdown[data-phase="over"] .bigstate { display: block; }
 
@@ -894,7 +894,7 @@ function tick() {
     $("#ss").textContent = pad(Math.floor(d / 1e3) % 60);
     cd.dataset.phase = "before";
   } else if (now < endMs) {
-    // In Shiloh week: "Live now" only while a session is on. Between sessions and overnight, count down to the next one.
+    // In Shiloh week: "Live now" only while a session is on. Between sessions and overnight, say what is next, when and where.
     const w = whereNow(now), s = w.cur || w.next, day = s.di + 1, of = "Day " + day + " of " + CONFIG.days.length;
     if (w.cur) {
       cd.dataset.phase = "live";
@@ -904,14 +904,14 @@ function tick() {
       $("#cdState").textContent = "Happening now at " + venueOf(s.d).name + ": " + s.it.what + ".";
       chip.classList.add("live"); chipText.textContent = "Live in Lincoln";
     } else {
-      const d = s.start - now;
+      const mins = Math.ceil((s.start - now) / 6e4), gap = Math.floor(s.start / 864e5) - Math.floor(now / 864e5);
+      const when = gap === 0 ? "today" : gap === 1 ? "tomorrow" : "on " + s.d.label + " " + s.d.date;
       cd.dataset.phase = "next";
-      $("#cdLabel").textContent = "Up next · " + of;
-      $("#cdWhen").textContent = s.d.label + " " + s.d.date + " · " + s.it.t;
-      $("#hh").textContent = pad(Math.floor(d / 36e5));
-      $("#mm").textContent = pad(Math.floor(d / 6e4) % 60);
-      $("#ss").textContent = pad(Math.floor(d / 1e3) % 60);
-      $("#cdState").textContent = (w.prev && w.prev.di !== s.di ? "Day " + (w.prev.di + 1) + " is complete. " : "") + "Next: " + s.it.what + ", " + s.it.t + " at " + venueOf(s.d).name + ".";
+      $("#cdLabel").textContent = "Up next";
+      $("#cdWhen").textContent = of;
+      $("#bigstate").textContent = s.d.label + " " + s.it.t + " · " + s.it.what.split(" · ").pop();
+      $("#cdState").textContent = (mins > 60 && w.prev && w.prev.di !== s.di ? "Day " + (w.prev.di + 1) + " is complete. " : "")
+        + (mins <= 60 ? "Starts in " + mins + (mins === 1 ? " minute" : " minutes") : "We meet " + when) + " at " + venueOf(s.d).name + ".";
       chip.classList.remove("live"); chipText.textContent = of;
     }
   } else {
