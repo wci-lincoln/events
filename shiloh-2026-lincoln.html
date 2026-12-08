@@ -105,6 +105,8 @@ h1.eyebrow { margin: 6px 0 0; }
 .countdown[data-phase="live"] { background: linear-gradient(160deg, #3fbf7f, #1f8f5a); color: #fff; }
 .countdown[data-phase="live"] .unit, .countdown[data-phase="over"] .unit { display: none; }
 .countdown[data-phase="live"] .digits, .countdown[data-phase="over"] .digits { display: none; }
+.countdown[data-phase="next"] .digits { grid-template-columns: repeat(3, 1fr); }
+.countdown[data-phase="next"] .unit:first-child { display: none; }
 .countdown .bigstate { display: none; font-family: var(--font-display); font-weight: 800; font-size: clamp(30px, 8vw, 46px); line-height: 1.05; text-transform: none; margin-top: 8px; position: relative; }
 .countdown[data-phase="live"] .bigstate, .countdown[data-phase="over"] .bigstate { display: block; }
 
@@ -700,6 +702,9 @@ const CONFIG = {
   pageUrl: "https://wci-lincoln.github.io/events/shiloh-2026/", // the public link for this page (used for the QR code and share buttons)
   start: "2026-12-08T17:00:00Z",                 // Opening Encounter Night, Lincoln (UK time is GMT in December)
   end:   "2026-12-13T14:00:00Z",                 // after the Sunday Thanksgiving services
+  // When each kind of session finishes, UK time. The banner uses this to say "Live now" only while a session is on,
+  // and "Up next" in between. Each day ends at 8:30pm. A day can override a block with its own `ends`.
+  ends: { prayer: "6:00am", morning: "9:15am", classes: "1:00pm", evening: "8:30pm" },
   venues: {                                      // each day in `days` names its venue by key
     moorland: { name: "Moorland Community Centre", short: "Moorland", address: "Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH" },
     bud: { name: "Bud Robinson Community Centre", short: "Bud Robinson", address: "Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS" }
@@ -756,7 +761,7 @@ const CONFIG = {
       { t: "6:15am", what: "Morning Session · Hour of Visitation", sub: "Four teaching sessions", block: "morning" },
       { t: "11:30am", what: "Specialised Classes", sub: "Pick one class", block: "classes" },
       { t: "6:00pm", what: "Victory Celebration Night", sub: "Friday evening session. Come to celebrate", block: "evening" } ] },
-    { key: "sat", label: "Sat", date: "12 Dec", venue: "moorland", items: [
+    { key: "sat", label: "Sat", date: "12 Dec", venue: "moorland", ends: { morning: "9:00am" }, items: [
       { t: "6:00am", what: "Impartation Service", sub: "Saturday morning session, 6:00am UK time", block: "morning" } ] },
     { key: "sun", label: "Sun", date: "13 Dec", venue: "moorland", items: [
       { t: "9:20am", what: "Shiloh Thanksgiving Service 1", sub: "Bring your invitees and new converts" },
@@ -779,10 +784,30 @@ const VENUES = CONFIG.venues, MAIN = CONFIG.days[0].venue;
 const OTHER_VENUES = Object.keys(VENUES).filter(k => k !== MAIN);
 const venueOf = d => VENUES[d.venue];
 const mapsUrl = v => "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(v.address);
-// The day people are getting ready for: from 9pm UK the page looks ahead to the next morning.
+/* ---------- the week as a timeline ---------- */
+// Every session with its real start and end (the UK is on GMT in December, so UK time is UTC).
+// A session ends at CONFIG.ends for its block (a day can override), never later than the next session that day starts.
+function ukMs(date, t) {
+  const m = t.match(/^(\d{1,2}):(\d{2})(am|pm)$/);
+  return Date.UTC(2026, 11, parseInt(date, 10), (+m[1] % 12) + (m[3] === "pm" ? 12 : 0), +m[2]);
+}
+const TIMELINE = CONFIG.days.flatMap((d, di) => d.items.map((it, k) => {
+  const start = ukMs(d.date, it.t), following = d.items[k + 1];
+  const until = (d.ends && d.ends[it.block]) || CONFIG.ends[it.block];
+  let end = until ? ukMs(d.date, until) : start + 2 * 36e5;
+  if (following) end = Math.min(end, ukMs(d.date, following.t));
+  if (end <= start) end = start + 2 * 36e5;
+  return { di, d, it, start, end };
+}));
+TIMELINE[TIMELINE.length - 1].end = Math.max(TIMELINE[TIMELINE.length - 1].end, Date.parse(CONFIG.end));
+// The session on now, the next one to start, and the last one to finish.
+function whereNow(now) {
+  return { cur: TIMELINE.find(x => x.start <= now && now < x.end), next: TIMELINE.find(x => x.start > now), prev: TIMELINE.filter(x => x.end <= now).pop() };
+}
+// The day people are on or getting ready for: once a day's last session ends, the page looks ahead to the next day.
 function dayIndexNow() {
-  const i = Math.floor((Date.now() + 3 * 36e5 - Date.parse("2026-12-08T00:00:00Z")) / 864e5);
-  return Math.min(Math.max(i, 0), CONFIG.days.length - 1);
+  const w = whereNow(Date.now());
+  return (w.cur || w.next || TIMELINE[TIMELINE.length - 1]).di;
 }
 function setDirections() {
   const v = venueOf(CONFIG.days[dayIndexNow()]);
@@ -869,20 +894,33 @@ function tick() {
     $("#ss").textContent = pad(Math.floor(d / 1e3) % 60);
     cd.dataset.phase = "before";
   } else if (now < endMs) {
-    cd.dataset.phase = "live";
-    const day = Math.floor((now - Date.parse("2026-12-08T00:00:00Z")) / 864e5) + 1;
-    $("#cdLabel").textContent = "Shiloh 2026 is on";
-    $("#cdWhen").textContent = "Day " + day + " of 6";
-    $("#bigstate").textContent = "Live now · Day " + day;
-    $("#cdState").textContent = "Come to " + venueOf(CONFIG.days[dayIndexNow()]).name + ". Buses are running.";
-    chip.classList.add("live"); chipText.textContent = "Live in Lincoln";
+    // In Shiloh week: "Live now" only while a session is on. Between sessions and overnight, count down to the next one.
+    const w = whereNow(now), s = w.cur || w.next, day = s.di + 1, of = "Day " + day + " of " + CONFIG.days.length;
+    if (w.cur) {
+      cd.dataset.phase = "live";
+      $("#cdLabel").textContent = "Shiloh 2026 is on";
+      $("#cdWhen").textContent = of;
+      $("#bigstate").textContent = "Live now · Day " + day;
+      $("#cdState").textContent = "Happening now at " + venueOf(s.d).name + ": " + s.it.what + ".";
+      chip.classList.add("live"); chipText.textContent = "Live in Lincoln";
+    } else {
+      const d = s.start - now;
+      cd.dataset.phase = "next";
+      $("#cdLabel").textContent = "Up next · " + of;
+      $("#cdWhen").textContent = s.d.label + " " + s.d.date + " · " + s.it.t;
+      $("#hh").textContent = pad(Math.floor(d / 36e5));
+      $("#mm").textContent = pad(Math.floor(d / 6e4) % 60);
+      $("#ss").textContent = pad(Math.floor(d / 1e3) % 60);
+      $("#cdState").textContent = (w.prev && w.prev.di !== s.di ? "Day " + (w.prev.di + 1) + " is complete. " : "") + "Next: " + s.it.what + ", " + s.it.t + " at " + venueOf(s.d).name + ".";
+      chip.classList.remove("live"); chipText.textContent = of;
+    }
   } else {
     cd.dataset.phase = "over";
     $("#cdLabel").textContent = "Shiloh 2026";
     $("#cdWhen").textContent = "8 – 13 Dec 2026";
     $("#bigstate").textContent = "Thank you, Lincoln";
     $("#cdState").textContent = "Shiloh 2026 has ended. Share your testimony below, and see you at Shiloh 2027.";
-    chipText.textContent = "Shiloh 2026 has ended";
+    chip.classList.remove("live"); chipText.textContent = "Shiloh 2026 has ended";
   }
 }
 tick(); setInterval(tick, 1000);
@@ -905,8 +943,7 @@ const daysEl = $("#days"), schedEl = $("#sched");
 function pickDefaultDay() {
   const now = Date.now();
   if (now < startMs || now > endMs) return 0;
-  const i = Math.floor((now - Date.parse("2026-12-08T00:00:00Z")) / 864e5);
-  return Math.min(Math.max(i, 0), CONFIG.days.length - 1);
+  return dayIndexNow();
 }
 function renderDay(i) {
   $$(".day", daysEl).forEach((b, j) => b.setAttribute("aria-selected", String(i === j)));
