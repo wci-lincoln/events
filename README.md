@@ -13,7 +13,7 @@ The root address redirects to the current event.
 ## What an event page does
 
 - Countdown that switches to "Live now · Day N" while the event is on.
-- Programme by day, with each day's venue. For Shiloh, the three daily blocks: Morning Session
+- Programme by day, with each day's venue. For Shiloh, the four daily blocks: Morning Session
   (Hour of Visitation), Specialised Classes and Evening Session (Encounter Night); Friday evening
   is the Victory Celebration Night and Saturday morning the Impartation Service.
 - Bookings: bus seats (day-by-session grid), specialised class per day, polo shirts and hoodies, stay, volunteering,

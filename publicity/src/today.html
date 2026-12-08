@@ -28,12 +28,12 @@ body[data-size=wide] .frame { width:1920px; height:1080px; }
 .foot .cta { font-size:34px; color:var(--crimson); } .foot .sub { font-size:22px; color:rgba(27,6,8,.75); margin-top:8px; line-height:1.3; max-width:640px; }
 .seal { right:70px; bottom:-80px; }
 /* square: four sessions have to fit above the QR */
-body[data-size=square] .head { padding:50px 70px 30px; } body[data-size=square] .head .kick { margin-top:18px; font-size:22px; }
+body[data-size=square] .head { padding:42px 70px 24px; } body[data-size=square] .head .kick { margin-top:18px; font-size:22px; }
 body[data-size=square] .head h1 { font-size:84px; } body[data-size=square] .head .date { font-size:30px; margin-top:12px; }
 body[data-size=square] .head .venue { margin-top:12px; padding:10px 22px 9px; } body[data-size=square] .head .venue small { font-size:17px; } body[data-size=square] .head .venue b { font-size:28px; } body[data-size=square] .head .venue span { font-size:19px; }
-body[data-size=square] .body { padding:30px 70px 50px; } body[data-size=square] .row { padding:12px 0; grid-template-columns:200px 1fr; }
+body[data-size=square] .body { padding:30px 70px 50px; } body[data-size=square] .row { padding:8px 0; grid-template-columns:200px 1fr; }
 body[data-size=square] .row .t { font-size:52px; } body[data-size=square] .row b { font-size:34px; } body[data-size=square] .row span { font-size:20px; margin-top:6px; }
-body[data-size=square] .note { font-size:26px; margin-top:14px; } body[data-size=square] .foot { padding-top:12px; } body[data-size=square] .qr { width:200px; height:200px; }
+body[data-size=square] .note { font-size:26px; margin-top:10px; } body[data-size=square] .foot { padding-top:10px; } body[data-size=square] .qr { width:150px; height:150px; padding:12px; }
 body[data-size=square] .seal { bottom:-70px; transform:scale(.8); transform-origin:bottom right; }
 /* story */
 body[data-size=story] .head { padding:80px 80px 70px; } body[data-size=story] .head .kick { margin-top:90px; font-size:26px; }
@@ -49,8 +49,8 @@ body[data-size=wide] .head { width:860px; padding:60px 80px 70px; display:flex; 
 body[data-size=wide] .head .kick { margin-top:auto; font-size:34px; } body[data-size=wide] .head h1 { font-size:150px; } body[data-size=wide] .head .date { font-size:54px; }
 body[data-size=wide] .head .venue { margin-top:28px; padding:18px 30px 16px; } body[data-size=wide] .head .venue small { font-size:36px; letter-spacing:.1em; } body[data-size=wide] .head .venue b { font-size:50px; } body[data-size=wide] .head .venue span { font-size:36px; }
 body[data-size=wide] .body { flex:1; padding:70px 80px 60px; }
-body[data-size=wide] .row { grid-template-columns:300px 1fr; padding:16px 0; } body[data-size=wide] .row .t { font-size:80px; } body[data-size=wide] .row b { font-size:52px; } body[data-size=wide] .row span { font-size:36px; color:var(--ink); font-weight:500; }
-body[data-size=wide] .note { font-size:42px; color:var(--crimson); font-weight:700; margin-top:26px; max-width:900px; } body[data-size=wide] .foot .cta { font-size:44px; } body[data-size=wide] .foot .sub { font-size:32px; max-width:720px; color:var(--ink); } body[data-size=wide] .qr { width:260px; height:260px; }
+body[data-size=wide] .row { grid-template-columns:270px 1fr; padding:10px 0; } body[data-size=wide] .row .t { font-size:70px; } body[data-size=wide] .row b { font-size:46px; } body[data-size=wide] .row span { font-size:32px; color:var(--ink); font-weight:500; }
+body[data-size=wide] .note { font-size:42px; color:var(--crimson); font-weight:700; margin-top:18px; max-width:900px; } body[data-size=wide] .foot .cta { font-size:44px; } body[data-size=wide] .foot .sub { font-size:32px; max-width:720px; color:var(--ink); } body[data-size=wide] .qr { width:220px; height:220px; padding:18px; }
 body[data-size=wide] .emblem img { width:84px; height:84px; } body[data-size=wide] .emblem b { font-size:30px; } body[data-size=wide] .emblem span { font-size:22px; }
 /* wide: no room for the tag beside the lockup, and the seal already says it */
 body[data-size=wide] .tag { display:none; }
@@ -63,7 +63,7 @@ body[data-size=wide] .seal { right:-60px; top:200px; bottom:auto; }
     <div class="foot"><div class="qr"><img src="qr.svg" alt=""></div><div><div class="cond cta">Everything on one page</div><div class="sub">Programme, directions, classes, testimonies and what to bring.</div></div></div></div>
 </div>
 <script>
-const FULL = [["6:00","am","Morning Session","Hour of Visitation, four teaching sessions"],["11:30","am","Specialised Classes","Pick your class"]];
+const FULL = [["5:00","am","Shiloh Prayer Hour","Intercession, one hour"],["6:15","am","Morning Session","Hour of Visitation, four teaching sessions"],["11:30","am","Specialised Classes","Pick your class"]];
 // Wednesday is at Bud Robinson Community Centre; every other day is at Moorland Community Centre.
 const MOORLAND = ["Venue", "Moorland Community Centre", "Moorland Avenue, Lincoln LN6 7NH"], BUD = ["Wednesday only", "Bud Robinson Community Centre", "Maple Street, Lincoln LN5 8QS"];
 const DAYS = [

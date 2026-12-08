@@ -15,7 +15,7 @@ The same messages are listed below if you would rather copy from here. The calen
 - **Round countdown days** (20, 15, 10, 7, 5, 3 and 1 days to go) use the countdown card.
 - **Every message** says who is inviting (Winners Chapel Lincoln), labels its facts (Date, Venue, Opens, Time) and ends with a
   plain line such as "Learn more at" or "Book your seat at" and the link.
-- **Send at 8:00pm** each evening, except opening day. Shiloh week is different: the 6:00am sessions need a night's notice,
+- **Send at 8:00pm** each evening, except opening day. Shiloh week is different: the 5:00am sessions need a night's notice,
   so each day's "Tomorrow at Shiloh" card goes out at 8:00pm the evening before. Tuesday 8 December has two posts: the opening
   night in the morning, and Wednesday's card at 8:00pm.
 - **Where the links go.** Transport posts open the free bus section, shirt posts open the shirt form, classes open the class
@@ -38,40 +38,40 @@ The same messages are listed below if you would rather copy from here. The calen
 
 | Date | Send | Post | Image | Link |
 | --- | --- | --- | --- | --- |
-| Tue, 17 Nov | 8:00pm | Shiloh shirt | 11-shirt-square.png | tshirt |
-| Wed, 18 Nov | 8:00pm | Countdown · 20 days | countdown/2026-11-18-20-days-square.png | home |
-| Thu, 19 Nov | 8:00pm | Free bus | 05-bus-square.png | transport |
-| Fri, 20 Nov | 8:00pm | Classes | 06-classes-00-cover.png | classes |
-| Sat, 21 Nov | 8:00pm | Volunteer | 09-volunteer-square.png | volunteer |
-| Sun, 22 Nov | 8:00pm | Shiloh shirt | 11-shirt-square.png | tshirt |
-| Mon, 23 Nov | 8:00pm | Countdown · 15 days | countdown/2026-11-23-15-days-square.png | home |
-| Tue, 24 Nov | 8:00pm | UK Foreign Delegates | 08-delegates-square.png | delegate |
-| Wed, 25 Nov | 8:00pm | Stay nearby (text only) | none (text only, WhatsApp shows the page preview) | camping |
-| Thu, 26 Nov | 8:00pm | Class spotlight | 06-classes-05.png | classes |
-| Fri, 27 Nov | 8:00pm | Free bus | 05-bus-square.png | transport |
-| Sat, 28 Nov | 8:00pm | Countdown · 10 days | countdown/2026-11-28-10-days-square.png | home |
-| Sun, 29 Nov | 8:00pm | Shiloh shirt | 11-shirt-square.png | tshirt |
-| Mon, 30 Nov | 8:00pm | Volunteer | 09-volunteer-square.png | volunteer |
-| Tue, 1 Dec | 8:00pm | Countdown · 7 days | countdown/2026-12-01-07-days-square.png | home |
-| Wed, 2 Dec | 8:00pm | Programme | 04-programme-story.png | programme |
-| Thu, 3 Dec | 8:00pm | Countdown · 5 days | countdown/2026-12-03-05-days-square.png | home |
-| Fri, 4 Dec | 8:00pm | Invite someone | 07-invite-story.png | home |
-| Sat, 5 Dec | 8:00pm | Countdown · 3 days | countdown/2026-12-05-03-days-square.png | programme |
-| Sun, 6 Dec | 8:00pm | Theme · Far Above | countdown/2026-12-06-02-days-square.png | home |
-| Mon, 7 Dec | 8:00pm | Countdown · 1 day | countdown/2026-12-07-01-days-square.png | arrive |
-| Tue, 8 Dec | 8:00am | Opening day | today/2026-12-08-day-1-square.png | home |
-| Tue, 8 Dec | 8:00pm | Tomorrow · Wednesday | tomorrow/2026-12-09-day-2-square.png | programme |
-| Wed, 9 Dec | 8:00pm | Tomorrow · Thursday | tomorrow/2026-12-10-day-3-square.png | programme |
-| Thu, 10 Dec | 8:00pm | Tomorrow · Friday | tomorrow/2026-12-11-day-4-square.png | programme |
-| Fri, 11 Dec | 8:00pm | Tomorrow · Saturday | tomorrow/2026-12-12-day-5-square.png | programme |
-| Sat, 12 Dec | 8:00pm | Tomorrow · Sunday | tomorrow/2026-12-13-day-6-square.png | home |
-| Sun, 13 Dec | 3:00pm | Thank you · testimonies (text only) | none (text only, WhatsApp shows the page preview) | testimonies |
+| Tue 17 Nov | 8:00pm | Shiloh shirt | 11-shirt-square.png | tshirt |
+| Wed 18 Nov | 8:00pm | Countdown · 20 days | countdown/2026-11-18-20-days-square.png | home |
+| Thu 19 Nov | 8:00pm | Free bus | 05-bus-square.png | transport |
+| Fri 20 Nov | 8:00pm | Classes | 06-classes-00-cover.png | classes |
+| Sat 21 Nov | 8:00pm | Volunteer | 09-volunteer-square.png | volunteer |
+| Sun 22 Nov | 8:00pm | Shiloh shirt | 11-shirt-square.png | tshirt |
+| Mon 23 Nov | 8:00pm | Countdown · 15 days | countdown/2026-11-23-15-days-square.png | home |
+| Tue 24 Nov | 8:00pm | UK Foreign Delegates | 08-delegates-square.png | delegate |
+| Wed 25 Nov | 8:00pm | Stay nearby (text only) | none (text only, WhatsApp shows the page preview) | camping |
+| Thu 26 Nov | 8:00pm | Class spotlight | 06-classes-05.png | classes |
+| Fri 27 Nov | 8:00pm | Free bus | 05-bus-square.png | transport |
+| Sat 28 Nov | 8:00pm | Countdown · 10 days | countdown/2026-11-28-10-days-square.png | home |
+| Sun 29 Nov | 8:00pm | Shiloh shirt | 11-shirt-square.png | tshirt |
+| Mon 30 Nov | 8:00pm | Volunteer | 09-volunteer-square.png | volunteer |
+| Tue 1 Dec | 8:00pm | Countdown · 7 days | countdown/2026-12-01-07-days-square.png | home |
+| Wed 2 Dec | 8:00pm | Programme | 04-programme-story.png | programme |
+| Thu 3 Dec | 8:00pm | Countdown · 5 days | countdown/2026-12-03-05-days-square.png | home |
+| Fri 4 Dec | 8:00pm | Invite someone | 07-invite-story.png | home |
+| Sat 5 Dec | 8:00pm | Countdown · 3 days | countdown/2026-12-05-03-days-square.png | programme |
+| Sun 6 Dec | 8:00pm | Theme · Far Above | countdown/2026-12-06-02-days-square.png | home |
+| Mon 7 Dec | 8:00pm | Countdown · 1 day | countdown/2026-12-07-01-days-square.png | arrive |
+| Tue 8 Dec | 8:00am | Opening day | today/2026-12-08-day-1-square.png | home |
+| Tue 8 Dec | 8:00pm | Tomorrow · Wednesday | tomorrow/2026-12-09-day-2-square.png | programme |
+| Wed 9 Dec | 8:00pm | Tomorrow · Thursday | tomorrow/2026-12-10-day-3-square.png | programme |
+| Thu 10 Dec | 8:00pm | Tomorrow · Friday | tomorrow/2026-12-11-day-4-square.png | programme |
+| Fri 11 Dec | 8:00pm | Tomorrow · Saturday | tomorrow/2026-12-12-day-5-square.png | programme |
+| Sat 12 Dec | 8:00pm | Tomorrow · Sunday | tomorrow/2026-12-13-day-6-square.png | home |
+| Sun 13 Dec | 3:00pm | Thank you · testimonies (text only) | none (text only, WhatsApp shows the page preview) | testimonies |
 
 ## The messages
 
 Images are in `publicity/out/`, resized copies for phones in `publicity/whatsapp/web/img/`.
 
-### Tue, 17 Nov · 8:00pm · Shiloh shirt · 21 days to go
+### Tue 17 Nov · 8:00pm · Shiloh shirt · 21 days to go
 
 Image: `11-shirt-square.png`
 
@@ -94,7 +94,7 @@ Winners Chapel Lincoln has polo shirts and hoodies for Shiloh 2026, carrying thi
 Reserve yours at https://wci-lincoln.github.io/events/shiloh-2026/#tshirt
 ```
 
-### Wed, 18 Nov · 8:00pm · Countdown · 20 days · 20 days to go
+### Wed 18 Nov · 8:00pm · Countdown · 20 days · 20 days to go
 
 Image: `countdown/2026-11-18-20-days-square.png`
 
@@ -111,14 +111,14 @@ Shiloh is six days of prayer, the Word and encounters with God, and Winners Chap
 Learn more at https://wci-lincoln.github.io/events/shiloh-2026/
 ```
 
-### Thu, 19 Nov · 8:00pm · Free bus · 19 days to go
+### Thu 19 Nov · 8:00pm · Free bus · 19 days to go
 
 Image: `05-bus-square.png`
 
 ```text
 *Nobody should miss Shiloh because of a lift.* 🚌
 
-Winners Chapel Lincoln is running a free bus to every session, including the 6:00am ones. Choose your pick-up point and the sessions you are coming to, then book your seat.
+Winners Chapel Lincoln is running a free bus to every session, including the 5:00am ones. Choose your pick-up point and the sessions you are coming to, then book your seat.
 
 *Pick-up points:*
 • Lincoln
@@ -132,7 +132,7 @@ Winners Chapel Lincoln is running a free bus to every session, including the 6:0
 Book your seat at https://wci-lincoln.github.io/events/shiloh-2026/#transport
 ```
 
-### Fri, 20 Nov · 8:00pm · Classes · 18 days to go
+### Fri 20 Nov · 8:00pm · Classes · 18 days to go
 
 Image: `06-classes-00-cover.png`
 
@@ -158,7 +158,7 @@ Shiloh 2026 at Winners Chapel Lincoln has seven specialised classes. Each one ta
 Choose your class at https://wci-lincoln.github.io/events/shiloh-2026/#classes
 ```
 
-### Sat, 21 Nov · 8:00pm · Volunteer · 17 days to go
+### Sat 21 Nov · 8:00pm · Volunteer · 17 days to go
 
 Image: `09-volunteer-square.png`
 
@@ -176,12 +176,12 @@ Winners Chapel Lincoln needs volunteers for Shiloh 2026. Choose the unit you wan
 • Intercession
 • First aid
 
-*When:* any of the six days, Tuesday 8 to Sunday 13 December, up to three sessions a day
+*When:* any of the six days, Tuesday 8 to Sunday 13 December, up to four sessions a day
 
 Sign up at https://wci-lincoln.github.io/events/shiloh-2026/#volunteer
 ```
 
-### Sun, 22 Nov · 8:00pm · Shiloh shirt · 16 days to go
+### Sun 22 Nov · 8:00pm · Shiloh shirt · 16 days to go
 
 Image: `11-shirt-square.png`
 
@@ -199,7 +199,7 @@ The Shiloh 2026 hoodie from Winners Chapel Lincoln has Far Above across the fron
 Reserve yours at https://wci-lincoln.github.io/events/shiloh-2026/#tshirt
 ```
 
-### Mon, 23 Nov · 8:00pm · Countdown · 15 days · 15 days to go
+### Mon 23 Nov · 8:00pm · Countdown · 15 days · 15 days to go
 
 Image: `countdown/2026-11-23-15-days-square.png`
 
@@ -216,7 +216,7 @@ Shiloh is the biggest week of the year at Winners Chapel Lincoln: six days, with
 Learn more at https://wci-lincoln.github.io/events/shiloh-2026/
 ```
 
-### Tue, 24 Nov · 8:00pm · UK Foreign Delegates · 14 days to go
+### Tue 24 Nov · 8:00pm · UK Foreign Delegates · 14 days to go
 
 Image: `08-delegates-square.png`
 
@@ -230,14 +230,14 @@ Every year a delegation from the UK travels to Canaanland, Ota, for Shiloh. If y
 Register your interest at https://wci-lincoln.github.io/events/shiloh-2026/#delegate
 ```
 
-### Wed, 25 Nov · 8:00pm · Stay nearby (text only) · 13 days to go
+### Wed 25 Nov · 8:00pm · Stay nearby (text only) · 13 days to go
 
 Image: none
 
 ```text
 *Travelling to Lincoln for Shiloh 2026?* 🏠
 
-If you are coming from out of town, or want to stay close for the 6:00am sessions, the hospitality team at Winners Chapel Lincoln can help. Tell us who is coming and for how long, and the team will come back to you with options.
+If you are coming from out of town, or want to stay close for the 5:00am sessions, the hospitality team at Winners Chapel Lincoln can help. Tell us who is coming and for how long, and the team will come back to you with options.
 
 *Date:* Tuesday 8 to Sunday 13 December 2026
 
@@ -247,7 +247,7 @@ If you are coming from out of town, or want to stay close for the 6:00am session
 Tell us at https://wci-lincoln.github.io/events/shiloh-2026/#camping
 ```
 
-### Thu, 26 Nov · 8:00pm · Class spotlight · 12 days to go
+### Thu 26 Nov · 8:00pm · Class spotlight · 12 days to go
 
 Image: `06-classes-05.png`
 
@@ -264,7 +264,7 @@ Winners Chapel Lincoln is running seven specialised classes at Shiloh 2026, and 
 Book your class at https://wci-lincoln.github.io/events/shiloh-2026/#classes
 ```
 
-### Fri, 27 Nov · 8:00pm · Free bus · 11 days to go
+### Fri 27 Nov · 8:00pm · Free bus · 11 days to go
 
 Image: `05-bus-square.png`
 
@@ -285,7 +285,7 @@ The free bus from Winners Chapel Lincoln runs to every session from four pick-up
 Book your seat at https://wci-lincoln.github.io/events/shiloh-2026/#transport
 ```
 
-### Sat, 28 Nov · 8:00pm · Countdown · 10 days · 10 days to go
+### Sat 28 Nov · 8:00pm · Countdown · 10 days · 10 days to go
 
 Image: `countdown/2026-11-28-10-days-square.png`
 
@@ -302,7 +302,7 @@ Winners Chapel Lincoln is getting ready to welcome you. The programme, the booki
 Learn more at https://wci-lincoln.github.io/events/shiloh-2026/
 ```
 
-### Sun, 29 Nov · 8:00pm · Shiloh shirt · 9 days to go
+### Sun 29 Nov · 8:00pm · Shiloh shirt · 9 days to go
 
 Image: `11-shirt-square.png`
 
@@ -320,7 +320,7 @@ The Shiloh 2026 polo shirts and hoodies from Winners Chapel Lincoln come in whit
 Reserve yours at https://wci-lincoln.github.io/events/shiloh-2026/#tshirt
 ```
 
-### Mon, 30 Nov · 8:00pm · Volunteer · 8 days to go
+### Mon 30 Nov · 8:00pm · Volunteer · 8 days to go
 
 Image: `09-volunteer-square.png`
 
@@ -329,12 +329,12 @@ Image: `09-volunteer-square.png`
 
 Winners Chapel Lincoln needs volunteers in every unit, from driving and welcome to media, kitchen and first aid. Tell us the days and sessions you can cover and we will put you on a rota that fits your week.
 
-*When:* any of the six days, Tuesday 8 to Sunday 13 December, up to three sessions a day
+*When:* any of the six days, Tuesday 8 to Sunday 13 December, up to four sessions a day
 
 Sign up at https://wci-lincoln.github.io/events/shiloh-2026/#volunteer
 ```
 
-### Tue, 1 Dec · 8:00pm · Countdown · 7 days · 7 days to go
+### Tue 1 Dec · 8:00pm · Countdown · 7 days · 7 days to go
 
 Image: `countdown/2026-12-01-07-days-square.png`
 
@@ -351,7 +351,7 @@ Next Tuesday, Winners Chapel Lincoln begins six days of prayer and the Word. Use
 Learn more at https://wci-lincoln.github.io/events/shiloh-2026/
 ```
 
-### Wed, 2 Dec · 8:00pm · Programme · 6 days to go
+### Wed 2 Dec · 8:00pm · Programme · 6 days to go
 
 Image: `04-programme-story.png`
 
@@ -361,7 +361,8 @@ Image: `04-programme-story.png`
 Shiloh 2026 at Winners Chapel Lincoln runs from Tuesday 8 to Sunday 13 December, and each day builds on the one before. This is what a full day looks like, so you can plan to be in every session.
 
 *A full day:*
-• Morning Session: 6:00am
+• Prayer Hour: 5:00am
+• Morning Session: 6:15am
 • Specialised Classes: 11:30am
 • Encounter Night: 6:00pm
 
@@ -371,7 +372,7 @@ Shiloh 2026 at Winners Chapel Lincoln runs from Tuesday 8 to Sunday 13 December,
 See the full programme at https://wci-lincoln.github.io/events/shiloh-2026/#programme
 ```
 
-### Thu, 3 Dec · 8:00pm · Countdown · 5 days · 5 days to go
+### Thu 3 Dec · 8:00pm · Countdown · 5 days · 5 days to go
 
 Image: `countdown/2026-12-03-05-days-square.png`
 
@@ -388,7 +389,7 @@ Winners Chapel Lincoln is ready to welcome you. If there is anything you still n
 Learn more at https://wci-lincoln.github.io/events/shiloh-2026/
 ```
 
-### Fri, 4 Dec · 8:00pm · Invite someone · 4 days to go
+### Fri 4 Dec · 8:00pm · Invite someone · 4 days to go
 
 Image: `07-invite-story.png`
 
@@ -405,7 +406,7 @@ Shiloh at Winners Chapel Lincoln is free and open to everyone: family, friends, 
 Learn more at https://wci-lincoln.github.io/events/shiloh-2026/
 ```
 
-### Sat, 5 Dec · 8:00pm · Countdown · 3 days · 3 days to go
+### Sat 5 Dec · 8:00pm · Countdown · 3 days · 3 days to go
 
 Image: `countdown/2026-12-05-03-days-square.png`
 
@@ -422,7 +423,7 @@ Put Shiloh in your calendar now so you do not miss a session. The Winners Chapel
 Add the week to your calendar at https://wci-lincoln.github.io/events/shiloh-2026/#programme
 ```
 
-### Sun, 6 Dec · 8:00pm · Theme · Far Above · 2 days to go
+### Sun 6 Dec · 8:00pm · Theme · Far Above · 2 days to go
 
 Image: `countdown/2026-12-06-02-days-square.png`
 
@@ -441,7 +442,7 @@ Far Above is the theme of Shiloh 2026. Winners Chapel Lincoln invites you to com
 Learn more at https://wci-lincoln.github.io/events/shiloh-2026/
 ```
 
-### Mon, 7 Dec · 8:00pm · Countdown · 1 day · 1 days to go
+### Mon 7 Dec · 8:00pm · Countdown · 1 day · 1 days to go
 
 Image: `countdown/2026-12-07-01-days-square.png`
 
@@ -456,7 +457,7 @@ If this is your first time at Winners Chapel Lincoln, come to the welcome desk a
 See what to expect at https://wci-lincoln.github.io/events/shiloh-2026/#arrive
 ```
 
-### Tue, 8 Dec · 8:00am · Opening day
+### Tue 8 Dec · 8:00am · Opening day
 
 Image: `today/2026-12-08-day-1-square.png`
 
@@ -470,17 +471,18 @@ Winners Chapel Lincoln begins six days of Shiloh this evening with the Opening E
 Learn more at https://wci-lincoln.github.io/events/shiloh-2026/
 ```
 
-### Tue, 8 Dec · 8:00pm · Tomorrow · Wednesday
+### Tue 8 Dec · 8:00pm · Tomorrow · Wednesday
 
 Image: `tomorrow/2026-12-09-day-2-square.png`
 
 ```text
 *Tomorrow at Shiloh: the first full day, at Bud Robinson Community Centre.*
 
-Tomorrow is the first full day of Shiloh at Winners Chapel Lincoln, and it starts at 6:00am. For Wednesday only we meet at Bud Robinson Community Centre, not Moorland. Set your alarm tonight. 🙏
+Tomorrow is the first full day of Shiloh at Winners Chapel Lincoln, and it starts at 5:00am with the Prayer Hour. For Wednesday only we meet at Bud Robinson Community Centre, not Moorland. Set your alarm tonight. 🙏
 
 *Wednesday 9 December*
-• Morning Session: 6:00am
+• Prayer Hour: 5:00am
+• Morning Session: 6:15am
 • Specialised Classes: 11:30am
 • Encounter Night: 6:00pm
 
@@ -489,17 +491,18 @@ Tomorrow is the first full day of Shiloh at Winners Chapel Lincoln, and it start
 See the full programme at https://wci-lincoln.github.io/events/shiloh-2026/#programme
 ```
 
-### Wed, 9 Dec · 8:00pm · Tomorrow · Thursday
+### Wed 9 Dec · 8:00pm · Tomorrow · Thursday
 
 Image: `tomorrow/2026-12-10-day-3-square.png`
 
 ```text
 *Tomorrow at Shiloh: Thursday, day 3 of 6.*
 
-Shiloh continues at Winners Chapel Lincoln tomorrow, back at Moorland Community Centre. Each session builds on the one before, so plan to be in all three.
+Shiloh continues at Winners Chapel Lincoln tomorrow, back at Moorland Community Centre. Each session builds on the one before, so plan to be in all four.
 
 *Thursday 10 December*
-• Morning Session: 6:00am
+• Prayer Hour: 5:00am
+• Morning Session: 6:15am
 • Specialised Classes: 11:30am
 • Encounter Night: 6:00pm
 
@@ -508,7 +511,7 @@ Shiloh continues at Winners Chapel Lincoln tomorrow, back at Moorland Community 
 See the full programme at https://wci-lincoln.github.io/events/shiloh-2026/#programme
 ```
 
-### Thu, 10 Dec · 8:00pm · Tomorrow · Friday
+### Thu 10 Dec · 8:00pm · Tomorrow · Friday
 
 Image: `tomorrow/2026-12-11-day-4-square.png`
 
@@ -518,7 +521,8 @@ Image: `tomorrow/2026-12-11-day-4-square.png`
 Friday at Winners Chapel Lincoln follows the full-day programme and ends with the Victory Celebration Night at 6:00pm. Come ready to celebrate.
 
 *Friday 11 December*
-• Morning Session: 6:00am
+• Prayer Hour: 5:00am
+• Morning Session: 6:15am
 • Specialised Classes: 11:30am
 • Victory Celebration Night: 6:00pm
 
@@ -527,7 +531,7 @@ Friday at Winners Chapel Lincoln follows the full-day programme and ends with th
 See the full programme at https://wci-lincoln.github.io/events/shiloh-2026/#programme
 ```
 
-### Fri, 11 Dec · 8:00pm · Tomorrow · Saturday
+### Fri 11 Dec · 8:00pm · Tomorrow · Saturday
 
 Image: `tomorrow/2026-12-12-day-5-square.png`
 
@@ -543,7 +547,7 @@ Saturday has one session at Winners Chapel Lincoln, the Impartation Service, and
 See the full programme at https://wci-lincoln.github.io/events/shiloh-2026/#programme
 ```
 
-### Sat, 12 Dec · 8:00pm · Tomorrow · Sunday
+### Sat 12 Dec · 8:00pm · Tomorrow · Sunday
 
 Image: `tomorrow/2026-12-13-day-6-square.png`
 
@@ -561,7 +565,7 @@ Shiloh 2026 closes at Winners Chapel Lincoln with two Thanksgiving Services. Bri
 Learn more at https://wci-lincoln.github.io/events/shiloh-2026/
 ```
 
-### Sun, 13 Dec · 3:00pm · Thank you · testimonies (text only)
+### Sun 13 Dec · 3:00pm · Thank you · testimonies (text only)
 
 Image: none
 

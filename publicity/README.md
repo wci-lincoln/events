@@ -57,7 +57,7 @@ and on the phone; only the colours and sizes differ.
 | Files | What |
 | --- | --- |
 | `01-announce-story.png`, `02-announce-square.png`, `03-announce-fb-cover.png` | The announcement: Papa, the theme, dates, venue, QR. |
-| `04-programme-story.png` | A day at Shiloh: the three daily blocks, the special nights and the two venues. |
+| `04-programme-story.png` | A day at Shiloh: the four daily blocks, the special nights and the two venues. |
 | `05-bus-square.png`, `08-delegates-square.png`, `09-volunteer-square.png` | Free bus, UK Foreign Delegates ("Go to Canaanland"), volunteers. |
 | `06-classes-00-cover.png` … `06-classes-07.png` | Classes carousel: cover plus one card per class. |
 | `07-invite-story.png` | First-person invite for members to repost. |
