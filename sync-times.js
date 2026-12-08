@@ -9,9 +9,9 @@
 //   --from     read the programme from a saved copy of the site data instead of the network (testing)
 //
 // What it touches: the start times of the Tuesday evening, the Wed-Fri morning and evening sessions and the
-// Saturday Impartation Service, plus the countdown, the calendar link and the two sentences that quote the
-// morning time. A session listed in PINNED keeps Lincoln's own confirmed time. Specialised Classes (11:30am) and the Sunday services (WCI Lincoln's usual 9:20am and
-// 11:15am) are local and never change here. Venues are not touched.
+// Saturday Impartation Service, plus the countdown and the calendar link. A session listed in PINNED keeps
+// Lincoln's own confirmed time. The Shiloh Prayer Hour (5:00am), Specialised Classes (11:30am) and the Sunday
+// services (WCI Lincoln's usual 9:20am and 11:15am) are local and never change here. Venues are not touched.
 //
 // Prints one JSON object. Exit codes: 0 done (see "changed"), 2 the official programme was not in the
 // expected shape, 3 the page source was not in the expected shape, 4 working tree not clean (--track),
@@ -45,7 +45,15 @@ const HOURS = { morning: [4, 10], evening: [15, 21] };   // UK start hours we ac
 // Lincoln's own start times, confirmed locally. A pinned session keeps this UK time whatever the official
 // programme says, so the scheduled job does not move it back. Remove the line to follow the official time again.
 const PINNED = [
-  { date: "2026-12-08", title: "Opening Service", at: "2026-12-08T17:00:00Z" }   // 5:00pm UK, confirmed 8 Dec
+  { date: "2026-12-08", title: "Opening Service",    at: "2026-12-08T17:00:00Z" },   // 5:00pm UK, confirmed 8 Dec
+  // Wed to Fri, confirmed the evening of 8 Dec: Hour of Visitation 6:15am and Encounter Night 6:00pm UK time.
+  // (The Shiloh Prayer Hour, 5:00am, is Lincoln's own and is not in the official programme at all.)
+  { date: "2026-12-09", title: "Hour of Visitation", at: "2026-12-09T06:15:00Z" },
+  { date: "2026-12-09", title: "Encounter Night",    at: "2026-12-09T18:00:00Z" },
+  { date: "2026-12-10", title: "Hour of Visitation", at: "2026-12-10T06:15:00Z" },
+  { date: "2026-12-10", title: "Encounter Night",    at: "2026-12-10T18:00:00Z" },
+  { date: "2026-12-11", title: "Hour of Visitation", at: "2026-12-11T06:15:00Z" },
+  { date: "2026-12-11", title: "Encounter Night",    at: "2026-12-11T18:00:00Z" }
 ];
 
 function finish(code, out) { console.log(JSON.stringify(out, null, 2)); process.exit(code); }
@@ -136,14 +144,11 @@ async function liveCheck() {
       src = src.replace(day, (all, a, b, c) => a + items + c);
     }
     const opening = times[0], sat = times[times.length - 1];
-    const weekdayMornings = times.filter(w => w.block === "morning" && w.day !== "sat").sort((a, b) => uk(a.at).hour - uk(b.at).hour || a.at - b.at);
     const iso = opening.at.toISOString().replace(".000Z", "Z"), compact = iso.replace(/[-:]/g, "");
     src = swap(src, /(sub: "Saturday morning session, )[^"]*?( UK time")/, `$1${sat.t}$2`, "Saturday note");
     src = swap(src, /(\n  start: ")[^"]+(",)/, `$1${iso}$2`, "CONFIG.start");
     src = swap(src, /(<span id="cdWhen">Tue 8 Dec · )[^<]+(<\/span>)/, `$1${opening.t}$2`, "countdown label");
     src = swap(src, /(&dates=)\d{8}T\d{6}Z(\/20261213T140000Z)/, `$1${compact}$2`, "calendar link");
-    src = swap(src, /(especially for the )\S+( sessions\.)/, `$1${weekdayMornings[0].t}$2`, "driving note");
-    src = swap(src, /(want to be close for every )\S+( session\?)/, `$1${weekdayMornings[0].t}$2`, "stay note");
   } catch (e) {
     finish(e.shape ? 3 : 1, { changed: false, error: "page source not usable: " + e.message });
   }

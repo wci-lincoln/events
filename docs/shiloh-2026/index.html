@@ -362,7 +362,7 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
       <div class="panel">
         <p>Shiloh is the annual prophetic gathering of Living Faith Church Worldwide (Winners’ Chapel), instituted in 1999 by God through His servant Bishop David Oyedepo. Every December the Winners family gathers at Canaanland, Ota, and in viewing centres across the nations, to hear the Word, pray, and receive what God has for the coming year.</p>
         <h4>Come for all of it</h4>
-        <p>The Word at Shiloh builds from the Morning Session through the classes into the Encounter Night, so plan your week around all six days and come expecting.</p>
+        <p>The Word at Shiloh builds from the Prayer Hour through the Morning Session and the classes into the Encounter Night, so plan your week around all six days and come expecting.</p>
         <div class="tags"><button class="tag" data-copy="#Shiloh2026">#Shiloh2026</button><button class="tag" data-copy="#FarAbove">#FarAbove</button><button class="tag" data-copy="#WCILincoln">#WCILincoln</button></div>
       </div>
     </details>
@@ -418,7 +418,7 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
       </summary>
       <div class="panel">
         <h4>Driving?</h4>
-        <p>If you have a car, come in it and fill the spare seats with someone on your way, especially for the 6:00am sessions.</p>
+        <p>If you have a car, come in it and fill the spare seats with someone on your way, especially for the 5:00am sessions.</p>
         <h4>Routes we already run</h4>
         <ul class="routes">
           <li><div><b>Lincoln</b><span>Meeting point sent on booking</span></div><em>Times sent on booking</em></li>
@@ -438,7 +438,7 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
           </div>
           <label class="f">Your seat, session by session</label>
           <div class="presets" data-grid="busGrid">
-            <button type="button" class="tag" data-preset="123">Every session</button>
+            <button type="button" class="tag" data-preset="1234">Every session</button>
             <button type="button" class="tag" data-preset="">Clear</button>
           </div>
           <div class="grid" id="busGrid" aria-label="Pick days and sessions"></div>
@@ -459,7 +459,7 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
         <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
       </summary>
       <div class="panel">
-        <p>Coming in from outside Lincoln, or want to be close for every 6:00am session? Tell us who is coming and for how long, and the hospitality team will come back to you with options.</p>
+        <p>Coming in from outside Lincoln, or want to be close for every 5:00am session? Tell us who is coming and for how long, and the hospitality team will come back to you with options.</p>
         <form class="form" id="campForm">
           <div class="row2">
             <label class="f">Name<input id="campName" required minlength="2" placeholder="Your full name"></label>
@@ -567,7 +567,7 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
         <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
       </summary>
       <div class="panel">
-        <p>Shiloh in Lincoln runs on volunteers. Six days, up to three sessions a day. Tick where you can help and we will put you on a rota that fits your week.</p>
+        <p>Shiloh in Lincoln runs on volunteers. Six days, up to four sessions a day. Tick where you can help and we will put you on a rota that fits your week.</p>
         <form class="form" id="volForm">
           <div class="row2">
             <label class="f">Name<input id="volName" required minlength="2" placeholder="Your full name"></label>
@@ -588,9 +588,9 @@ footer .social a { text-decoration: none; font-family: var(--font-cond); font-we
           </div>
           <label class="f">When can you serve?</label>
           <div class="presets" data-grid="volGrid">
-            <button type="button" class="tag" data-preset="1">Mornings</button>
-            <button type="button" class="tag" data-preset="3">Evenings</button>
-            <button type="button" class="tag" data-preset="123">Any session</button>
+            <button type="button" class="tag" data-preset="12">Mornings</button>
+            <button type="button" class="tag" data-preset="4">Evenings</button>
+            <button type="button" class="tag" data-preset="1234">Any session</button>
             <button type="button" class="tag" data-preset="">Clear</button>
           </div>
           <div class="grid" id="volGrid" aria-label="Pick the days and sessions you can cover"></div>
@@ -764,23 +764,26 @@ const CONFIG = {
     { role: "Everything else · call or text", value: "07732 200430" },// shirts, volunteering, general
     { role: "Email", value: "lincoln@winners-chapel.org.uk" }
   ],
-  // Lincoln programme, UK time, following shiloh2026.org (WAT is one hour ahead of the UK in December).
-  // `venue` is a key from `venues`. `block` ties an item to one of the three daily blocks (morning, classes, evening).
+  // Lincoln programme, UK time, as confirmed by the Lincoln committee (see PINNED in sync-times.js for the times held locally).
+  // `venue` is a key from `venues`. `block` ties an item to one of the four daily blocks (prayer, morning, classes, evening).
   days: [
     { key: "tue", label: "Tue", date: "8 Dec", venue: "moorland", items: [
       { t: "5:00pm", what: "Evening Session · Encounter Night", sub: "Opening night", block: "evening" } ] },
     { key: "wed", label: "Wed", date: "9 Dec", venue: "bud", items: [
-      { t: "6:00am", what: "Morning Session · Hour of Visitation", sub: "Four teaching sessions", block: "morning" },
+      { t: "5:00am", what: "Shiloh Prayer Hour", sub: "Intercession, one hour", block: "prayer" },
+      { t: "6:15am", what: "Morning Session · Hour of Visitation", sub: "Four teaching sessions", block: "morning" },
       { t: "11:30am", what: "Specialised Classes", sub: "Pick one class", block: "classes" },
-      { t: "5:00pm", what: "Evening Session · Encounter Night", sub: "Main evening session", block: "evening" } ] },
+      { t: "6:00pm", what: "Evening Session · Encounter Night", sub: "Main evening session", block: "evening" } ] },
     { key: "thu", label: "Thu", date: "10 Dec", venue: "moorland", items: [
-      { t: "6:00am", what: "Morning Session · Hour of Visitation", sub: "Four teaching sessions", block: "morning" },
+      { t: "5:00am", what: "Shiloh Prayer Hour", sub: "Intercession, one hour", block: "prayer" },
+      { t: "6:15am", what: "Morning Session · Hour of Visitation", sub: "Four teaching sessions", block: "morning" },
       { t: "11:30am", what: "Specialised Classes", sub: "Pick one class", block: "classes" },
-      { t: "5:00pm", what: "Evening Session · Encounter Night", sub: "Main evening session", block: "evening" } ] },
+      { t: "6:00pm", what: "Evening Session · Encounter Night", sub: "Main evening session", block: "evening" } ] },
     { key: "fri", label: "Fri", date: "11 Dec", venue: "moorland", items: [
-      { t: "6:00am", what: "Morning Session · Hour of Visitation", sub: "Four teaching sessions", block: "morning" },
+      { t: "5:00am", what: "Shiloh Prayer Hour", sub: "Intercession, one hour", block: "prayer" },
+      { t: "6:15am", what: "Morning Session · Hour of Visitation", sub: "Four teaching sessions", block: "morning" },
       { t: "11:30am", what: "Specialised Classes", sub: "Pick one class", block: "classes" },
-      { t: "5:00pm", what: "Victory Celebration Night", sub: "Friday evening session. Come to celebrate", block: "evening" } ] },
+      { t: "6:00pm", what: "Victory Celebration Night", sub: "Friday evening session. Come to celebrate", block: "evening" } ] },
     { key: "sat", label: "Sat", date: "12 Dec", venue: "moorland", items: [
       { t: "6:00am", what: "Impartation Service", sub: "Saturday morning session, 6:00am UK time", block: "morning" } ] },
     { key: "sun", label: "Sun", date: "13 Dec", venue: "moorland", items: [
@@ -914,9 +917,10 @@ tick(); setInterval(tick, 1000);
 
 /* ---------- programme ---------- */
 const SESSIONS = [
-  { n: 1, key: "morning", name: "Morning Session", short: "Morning" },
-  { n: 2, key: "classes", name: "Specialised Classes", short: "Specialised Classes" },
-  { n: 3, key: "evening", name: "Evening Session", short: "Evening" }
+  { n: 1, key: "prayer",  name: "Prayer Hour",     short: "Prayer Hour" },
+  { n: 2, key: "morning", name: "Morning Session", short: "Morning" },
+  { n: 3, key: "classes", name: "Specialised Classes", short: "Specialised Classes" },
+  { n: 4, key: "evening", name: "Evening Session", short: "Evening" }
 ];
 // Some sessions have their own name on a given day.
 function sessionName(d, sn, short) {
