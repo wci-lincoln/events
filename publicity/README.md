@@ -38,7 +38,7 @@ right; and a footer with "Shiloh 2026 · Far Above" and the opening details. The
 church's own emblem from winnerschapellincoln.org.uk, bare on light grounds and in a white
 roundel on dark ones (`00-logo-colour.png`, `00-logo-white.png`).
 
-Times follow the guide's format (`6:00pm`, `9:20am`). The brand font files are not in the
+Times follow the guide's format (`5:00pm`, `9:20am`). The brand font files are not in the
 repository; drop them into `src/fonts/` (names in `src/fonts/README.md`) and re-render. Until
 then Google Fonts stand-ins are used: Bebas Neue for both Bebas faces, Montserrat for
 Gontserrat. The brand's signature script, Brother Signature, is not used on screen (see `BRAND.md`).

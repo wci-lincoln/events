@@ -151,7 +151,7 @@ const POSTS = [
   { date: "2026-12-02", send: "8:00pm", type: "Programme", image: "04-programme-story.png", link: "programme", verb: "See the full programme at",
     hook: "*Plan your Shiloh week.*",
     body: ["Shiloh 2026 at Winners Chapel Lincoln runs from Tuesday 8 to Sunday 13 December, and each day builds on the one before. This is what a full day looks like, so you can plan to be in every session."],
-    facts: [list("A full day", [...DAY_ITEMS, "Encounter Night: 6:00pm"])], noDate: true },
+    facts: [list("A full day", [...DAY_ITEMS, "Encounter Night: 5:00pm"])], noDate: true },
 
   { date: "2026-12-03", send: "8:00pm", type: "Countdown · 5 days", image: "countdown/2026-12-03-05-days-square.png", link: "home", verb: "Learn more at",
     hook: "*5 days to Shiloh 2026.* 🔥",
@@ -186,17 +186,17 @@ const POSTS = [
   { date: "2026-12-08", send: "8:00pm", type: "Tomorrow · Wednesday", image: "tomorrow/2026-12-09-day-2-square.png", link: "programme", verb: "See the full programme at",
     hook: "*Tomorrow at Shiloh: the first full day, at Bud Robinson Community Centre.*",
     body: ["Tomorrow is the first full day of Shiloh at Winners Chapel Lincoln, and it starts at 5:00am with the Prayer Hour. For Wednesday only we meet at Bud Robinson Community Centre, not Moorland. Set your alarm tonight. 🙏"],
-    facts: [list("Wednesday 9 December", [...DAY_ITEMS, "Encounter Night: 6:00pm"], false)], noDate: true, where: BUD },
+    facts: [list("Wednesday 9 December", [...DAY_ITEMS, "Encounter Night: 5:00pm"], false)], noDate: true, where: BUD },
 
   { date: "2026-12-09", send: "8:00pm", type: "Tomorrow · Thursday", image: "tomorrow/2026-12-10-day-3-square.png", link: "programme", verb: "See the full programme at",
     hook: "*Tomorrow at Shiloh: Thursday, day 3 of 6.*",
     body: ["Shiloh continues at Winners Chapel Lincoln tomorrow, back at Moorland Community Centre. Each session builds on the one before, so plan to be in all four."],
-    facts: [list("Thursday 10 December", [...DAY_ITEMS, "Encounter Night: 6:00pm"], false)], noDate: true, where: MOORLAND },
+    facts: [list("Thursday 10 December", [...DAY_ITEMS, "Encounter Night: 5:00pm"], false)], noDate: true, where: MOORLAND },
 
   { date: "2026-12-10", send: "8:00pm", type: "Tomorrow · Friday", image: "tomorrow/2026-12-11-day-4-square.png", link: "programme", verb: "See the full programme at",
     hook: "*Tomorrow at Shiloh: Victory Celebration Night.* 🎉",
-    body: ["Friday at Winners Chapel Lincoln follows the full-day programme and ends with the Victory Celebration Night at 6:00pm. Come ready to celebrate."],
-    facts: [list("Friday 11 December", [...DAY_ITEMS, "Victory Celebration Night: 6:00pm"], false)], noDate: true, where: MOORLAND },
+    body: ["Friday at Winners Chapel Lincoln follows the full-day programme and ends with the Victory Celebration Night at 5:00pm. Come ready to celebrate."],
+    facts: [list("Friday 11 December", [...DAY_ITEMS, "Victory Celebration Night: 5:00pm"], false)], noDate: true, where: MOORLAND },
 
   { date: "2026-12-11", send: "8:00pm", type: "Tomorrow · Saturday", image: "tomorrow/2026-12-12-day-5-square.png", link: "programme", verb: "See the full programme at",
     hook: "*Tomorrow at Shiloh: the Impartation Service.*",

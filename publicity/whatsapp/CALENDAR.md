@@ -364,7 +364,7 @@ Shiloh 2026 at Winners Chapel Lincoln runs from Tuesday 8 to Sunday 13 December,
 • Prayer Hour: 5:00am
 • Morning Session: 6:15am
 • Specialised Classes: 11:30am
-• Encounter Night: 6:00pm
+• Encounter Night: 5:00pm
 
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
 *Wednesday 9 December only:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS
@@ -484,7 +484,7 @@ Tomorrow is the first full day of Shiloh at Winners Chapel Lincoln, and it start
 • Prayer Hour: 5:00am
 • Morning Session: 6:15am
 • Specialised Classes: 11:30am
-• Encounter Night: 6:00pm
+• Encounter Night: 5:00pm
 
 *Venue:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS (Wednesday only)
 
@@ -504,7 +504,7 @@ Shiloh continues at Winners Chapel Lincoln tomorrow, back at Moorland Community 
 • Prayer Hour: 5:00am
 • Morning Session: 6:15am
 • Specialised Classes: 11:30am
-• Encounter Night: 6:00pm
+• Encounter Night: 5:00pm
 
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
 
@@ -518,13 +518,13 @@ Image: `tomorrow/2026-12-11-day-4-square.png`
 ```text
 *Tomorrow at Shiloh: Victory Celebration Night.* 🎉
 
-Friday at Winners Chapel Lincoln follows the full-day programme and ends with the Victory Celebration Night at 6:00pm. Come ready to celebrate.
+Friday at Winners Chapel Lincoln follows the full-day programme and ends with the Victory Celebration Night at 5:00pm. Come ready to celebrate.
 
 *Friday 11 December*
 • Prayer Hour: 5:00am
 • Morning Session: 6:15am
 • Specialised Classes: 11:30am
-• Victory Celebration Night: 6:00pm
+• Victory Celebration Night: 5:00pm
 
 *Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH
 

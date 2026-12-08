@@ -49,7 +49,7 @@ English; one time format, `9:20am`; restrained punctuation.
 Avoid: generic wellness language ("holistic approach", "inner peace"); long all-capital
 paragraphs. Capitals are for short display titles and concise labels.
 
-In the kit: times are written `5:00am`, `6:15am`, `11:30am`, `6:00pm` everywhere (cards, captions,
+In the kit: times are written `5:00am`, `6:15am`, `11:30am`, `5:00pm` everywhere (cards, captions,
 guides). Sentences are set in Gontserrat in sentence case; only titles and labels are in
 capitals (Bebas has no lower case). Captions lead with the invitation and end with the time
 and place.
