@@ -801,9 +801,8 @@ const TIMELINE = CONFIG.days.flatMap((d, di) => d.items.map((it, k) => {
   let end = until ? ukMs(d.date, until) : start + 2 * 36e5;
   if (following) end = Math.min(end, ukMs(d.date, following.t));
   if (end <= start) end = start + 2 * 36e5;
-  return { di, d, it, start, end, endKnown: !!until };
+  return { di, d, it, start, end };
 }));
-const ukTime = ms => { const t = new Date(ms), h = t.getUTCHours(); return (h % 12 || 12) + ":" + String(t.getUTCMinutes()).padStart(2, "0") + (h < 12 ? "am" : "pm"); };
 TIMELINE[TIMELINE.length - 1].end = Math.max(TIMELINE[TIMELINE.length - 1].end, Date.parse(CONFIG.end));
 // The session on now, the next one to start, and the last one to finish.
 function whereNow(now) {
@@ -904,7 +903,7 @@ function tick() {
     // Both cards read the same way, one fact per line: what (big), when, where.
     const name = s.it.what.split(" · ").pop();
     if (w.cur) {
-      const card = `<span class="when">On now${s.endKnown ? ", until " + ukTime(s.end) : ""}</span>${venueOf(s.d).name}`;
+      const card = `<span class="when">On now</span>${venueOf(s.d).name}`;   // no end time: a session can run over
       cd.dataset.phase = "live";
       $("#cdLabel").textContent = "Live now";
       $("#cdWhen").textContent = of;
