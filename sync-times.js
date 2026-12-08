@@ -10,7 +10,7 @@
 //
 // What it touches: the start times of the Tuesday evening, the Wed-Fri morning and evening sessions and the
 // Saturday Impartation Service, plus the countdown, the calendar link and the two sentences that quote the
-// morning time. Specialised Classes (11:30am) and the Sunday services (WCI Lincoln's usual 9:20am and
+// morning time. A session listed in PINNED keeps Lincoln's own confirmed time. Specialised Classes (11:30am) and the Sunday services (WCI Lincoln's usual 9:20am and
 // 11:15am) are local and never change here. Venues are not touched.
 //
 // Prints one JSON object. Exit codes: 0 done (see "changed"), 2 the official programme was not in the
@@ -41,6 +41,12 @@ const WANTED = [
   { date: "2026-12-12", title: "Impartation Service", day: "sat", block: "morning" }
 ];
 const HOURS = { morning: [4, 10], evening: [15, 21] };   // UK start hours we accept without a person looking
+
+// Lincoln's own start times, confirmed locally. A pinned session keeps this UK time whatever the official
+// programme says, so the scheduled job does not move it back. Remove the line to follow the official time again.
+const PINNED = [
+  { date: "2026-12-08", title: "Opening Service", at: "2026-12-08T17:00:00Z" }   // 5:00pm UK, confirmed 8 Dec
+];
 
 function finish(code, out) { console.log(JSON.stringify(out, null, 2)); process.exit(code); }
 
@@ -104,9 +110,11 @@ async function liveCheck() {
     times = WANTED.map(w => {
       const hits = sessions.filter(s => s.title === w.title && uk(s.at).date === w.date);
       if (hits.length !== 1) throw new Error(`expected one "${w.title}" on ${w.date} (UK date), found ${hits.length}`);
-      const t = uk(hits[0].at), [lo, hi] = HOURS[w.block];
+      const pin = PINNED.find(p => p.date === w.date && p.title === w.title);
+      const at = pin ? new Date(pin.at) : hits[0].at;
+      const t = uk(at), [lo, hi] = HOURS[w.block];
       if (t.hour < lo || t.hour > hi) throw new Error(`"${w.title}" on ${w.date} starts at ${t.label} UK time, outside the ${w.block} range this script accepts`);
-      return { ...w, at: hits[0].at, t: t.label };
+      return { ...w, at, t: t.label, ...(pin ? { official: uk(hits[0].at).label } : {}) };
     });
   } catch (e) {
     finish(2, { changed: false, error: "official programme not usable: " + e.message });
@@ -142,6 +150,8 @@ async function liveCheck() {
 
   const changed = src !== before;
   const out = { changed, times: Object.fromEntries(times.map(w => [`${w.day} ${w.block}`, w.t])), changes };
+  const pinned = times.filter(w => w.official);
+  if (pinned.length) out.pinned = Object.fromEntries(pinned.map(w => [`${w.day} ${w.block}`, `${w.t} kept locally (official programme: ${w.official} UK time)`]));
   if (changed && !DRY) {
     fs.writeFileSync(SOURCE, src);
     execFileSync(process.execPath, [path.join(root, "build.js")], { cwd: root, stdio: "ignore" });
