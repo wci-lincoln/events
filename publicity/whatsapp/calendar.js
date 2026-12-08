@@ -38,7 +38,7 @@ const LINK_NAMES = {
 };
 
 const DATE = "*Date:* Tuesday 8 to Sunday 13 December 2026";
-const OPENS = "*Opens:* Tuesday 8 December, 6:00pm";
+const OPENS = "*Opens:* Tuesday 8 December, 5:00pm";
 const MOORLAND = "*Venue:* Moorland Community Centre, Moorland Avenue, Lincoln LN6 7NH";
 const BUD = "*Venue:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS (Wednesday only)";
 const VENUE = MOORLAND + "\n*Wednesday 9 December only:* Bud Robinson Community Centre, Maple Street, Lincoln LN5 8QS";
@@ -179,8 +179,8 @@ const POSTS = [
 
   // Shiloh week. The opening night is a morning post; every other day's card goes out the evening before.
   { date: "2026-12-08", send: "8:00am", type: "Opening day", image: "today/2026-12-08-day-1-square.png", link: "home", verb: "Learn more at",
-    hook: "*Shiloh 2026 opens today at 6:00pm.* 🔥",
-    body: ["Winners Chapel Lincoln begins six days of Shiloh this evening with the Opening Encounter Night. Arrive before 6:00pm, come expecting, and bring someone with you."],
+    hook: "*Shiloh 2026 opens today at 5:00pm.* 🔥",
+    body: ["Winners Chapel Lincoln begins six days of Shiloh this evening with the Opening Encounter Night. Arrive before 5:00pm, come expecting, and bring someone with you."],
     noDate: true, where: MOORLAND },
 
   { date: "2026-12-08", send: "8:00pm", type: "Tomorrow · Wednesday", image: "tomorrow/2026-12-09-day-2-square.png", link: "programme", verb: "See the full programme at",
