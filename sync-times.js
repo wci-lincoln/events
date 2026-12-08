@@ -46,14 +46,14 @@ const HOURS = { morning: [4, 10], evening: [15, 21] };   // UK start hours we ac
 // programme says, so the scheduled job does not move it back. Remove the line to follow the official time again.
 const PINNED = [
   { date: "2026-12-08", title: "Opening Service",    at: "2026-12-08T17:00:00Z" },   // 5:00pm UK, confirmed 8 Dec
-  // Wed to Fri, confirmed the evening of 8 Dec: Hour of Visitation 6:15am and Encounter Night 6:00pm UK time.
+  // Wed to Fri, confirmed the evening of 8 Dec: Hour of Visitation 6:15am and Encounter Night 5:00pm UK time.
   // (The Shiloh Prayer Hour, 5:00am, is Lincoln's own and is not in the official programme at all.)
   { date: "2026-12-09", title: "Hour of Visitation", at: "2026-12-09T06:15:00Z" },
-  { date: "2026-12-09", title: "Encounter Night",    at: "2026-12-09T18:00:00Z" },
+  { date: "2026-12-09", title: "Encounter Night",    at: "2026-12-09T17:00:00Z" },
   { date: "2026-12-10", title: "Hour of Visitation", at: "2026-12-10T06:15:00Z" },
-  { date: "2026-12-10", title: "Encounter Night",    at: "2026-12-10T18:00:00Z" },
+  { date: "2026-12-10", title: "Encounter Night",    at: "2026-12-10T17:00:00Z" },
   { date: "2026-12-11", title: "Hour of Visitation", at: "2026-12-11T06:15:00Z" },
-  { date: "2026-12-11", title: "Encounter Night",    at: "2026-12-11T18:00:00Z" }
+  { date: "2026-12-11", title: "Encounter Night",    at: "2026-12-11T17:00:00Z" }
 ];
 
 function finish(code, out) { console.log(JSON.stringify(out, null, 2)); process.exit(code); }
