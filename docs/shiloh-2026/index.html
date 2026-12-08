@@ -135,6 +135,8 @@ h1.eyebrow { margin: 6px 0 0; }
 .countdown[data-phase="live"] .digits, .countdown[data-phase="over"] .digits { display: none; }
 .countdown[data-phase="next"] .digits { display: none; }
 .countdown[data-phase="next"] .bigstate { display: block; }
+.countdown .bigstate { text-wrap: balance; }
+.countdown .state .when { display: block; font-family: var(--font-cond); font-weight: 800; font-size: 18px; letter-spacing: 0.04em; line-height: 1.25; }
 .countdown .bigstate { display: none; font-family: var(--font-display); font-weight: 800; font-size: clamp(30px, 8vw, 46px); line-height: 1.05; text-transform: none; margin-top: 8px; position: relative; }
 .countdown[data-phase="live"] .bigstate, .countdown[data-phase="over"] .bigstate { display: block; }
 
@@ -933,13 +935,14 @@ function tick() {
       chip.classList.add("live"); chipText.textContent = "Live in Lincoln";
     } else {
       const mins = Math.ceil((s.start - now) / 6e4), gap = Math.floor(s.start / 864e5) - Math.floor(now / 864e5);
-      const when = gap === 0 ? "today" : gap === 1 ? "tomorrow" : "on " + s.d.label + " " + s.d.date;
+      // One fact per line: what (big), when, where.
+      const when = (gap === 0 ? "Today" : gap === 1 ? "Tomorrow" : s.d.label + " " + s.d.date) + ", " + s.it.t + (mins <= 60 ? " · in " + mins + (mins === 1 ? " minute" : " minutes") : "");
+      const card = `<span class="when">${when}</span>${venueOf(s.d).name}`;
       cd.dataset.phase = "next";
       $("#cdLabel").textContent = "Up next";
       $("#cdWhen").textContent = of;
-      $("#bigstate").textContent = s.d.label + " " + s.it.t + " · " + s.it.what.split(" · ").pop();
-      $("#cdState").textContent = (mins > 60 && w.prev && w.prev.di !== s.di ? "Day " + (w.prev.di + 1) + " is complete. " : "")
-        + (mins <= 60 ? "Starts in " + mins + (mins === 1 ? " minute" : " minutes") : "We meet " + when) + " at " + venueOf(s.d).name + ".";
+      $("#bigstate").textContent = s.it.what.split(" · ").pop();
+      if ($("#cdState").innerHTML !== card) $("#cdState").innerHTML = card;
       chip.classList.remove("live"); chipText.textContent = of;
     }
   } else {
